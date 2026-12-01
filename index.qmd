@@ -32,4 +32,6 @@ A person defines the question. AI can suggest search terms, organize supplied ev
 
 This is a bounded teaching example of dataset discovery and selection. The figures describe sample metadata and suitability; they do not test microbial associations. Sequencing file downloads, checksum validation of those files, and storage belong in the separate [Public Sequencing Data Acquisition guide](https://ngsdata.complexdatainsights.com/). Statistical analysis follows in an assay-specific analysis guide.
 
+This workflow shares the question, search, and eligibility stages used in evidence synthesis. Here, the goal is to select suitable public data; combining evidence across studies requires additional methods.
+
 Updated December 2026 · [Complex Data Insights](https://complexdatainsights.com/)
