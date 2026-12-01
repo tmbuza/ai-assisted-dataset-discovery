@@ -22,17 +22,31 @@ book:
         - 05-choose-and-verify.qmd
         - 06-explain-the-choice.qmd
     - 07-my-study.qmd
+
+  appendices:
     - 99-inputs-and-checks.qmd
     - 999-references.qmd
+
 format:
   html:
     theme: cosmo
-    css: assets/css/cdi.css
     toc: true
-    toc-depth: 2
+    toc-depth: 3
     number-sections: false
-    code-copy: true
+    number-depth: 2
+    anchor-sections: true
+    link-external-icon: true
     code-fold: false
-    link-external-newwindow: true
+    code-summary: Show code
+    code-tools: false
+    smooth-scroll: true
+    mermaid:
+      theme: forest
+    css: assets/css/cdi.css
 execute:
+  echo: true
   eval: false
+  warning: false
+  message: false
+  freeze: auto
+  working-dir: .

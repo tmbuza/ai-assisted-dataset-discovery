@@ -56,3 +56,43 @@ The broad Europe PMC query is recorded with its first-page cap and total hits. T
 ## My study
 
 The extraction code is specific to these verified source sheets. Another dataset needs its own source mapping and checks. The blank templates support other assays and repositories without forcing their identifiers through a sequence-archive-only scoring script.
+
+## Using AI with supporting evidence
+
+Each prompt needs a clear task and relevant evidence. Attach the corresponding files or paste clearly labeled excerpts.
+
+```{mermaid}
+%%| eval: true
+%%| echo: false
+flowchart TD
+    A["Define the question and task"] --> B["Attach relevant files or excerpts"]
+    B --> C["Ask AI to review the supplied evidence"]
+    C --> D["Check claims against original sources"]
+    D --> E{"Is the evidence sufficient?"}
+    E -->|Yes| F["Record the decision and limitations"]
+    E -->|No| B
+```
+
+### What to provide
+
+| Discovery step | Supporting material | Human check |
+|---|---|---|
+| Describe the need | Research question and dataset brief | Requirements match the intended research |
+| Find candidates | Brief, search terms, and search log | Studies and source links exist |
+| Inspect evidence | Study methods, metadata, and field definitions | Claims match the original records |
+| Compare suitability | Brief and candidate comparison table | Judgments follow documented evidence |
+| Choose and verify | Sample decisions and verification output | Selected samples meet the criteria |
+| Explain the choice | Draft report and supporting tables | Conclusions reflect the evidence and limitations |
+
+### Instruction to include with each prompt
+
+Use the attached files and supplied excerpts as evidence. Identify the
+file, table, or field supporting each factual claim. Flag missing
+information rather than filling gaps with assumptions.
+
+::: {.callout-note title="Provide focused evidence"}
+Attach only the material needed for the task; the complete project ZIP
+is usually unnecessary. For tables, include column definitions and
+missing-value conventions. Metadata figures describe coverage and
+missingness; they do not establish microbiome associations.
+:::

@@ -586,121 +586,144 @@
   {
     "objectID": "99-inputs-and-checks.html",
     "href": "99-inputs-and-checks.html",
-    "title": "Inputs, source dictionary, and reproducibility checks",
+    "title": "Appendix A — Inputs, source dictionary, and reproducibility checks",
     "section": "",
     "text": "Exact workbook layout\nThe original Table_1.XLSX is kept unchanged in data/source/.\nThe first metadata header cell in row 3 is empty because the sample label appears in the preceding grouped header. The script explicitly renames the first column sample_id; it does not shift columns or infer sample IDs from row numbers.\nNA/blank/unknown markers are missing. The loader disables pandas’ default NA inference so the valid string None is not silently erased. Clinical screening is taken from authors’ subset membership and methods, not reconstructed by assuming that any missing clinical answer means absence of disease.",
     "crumbs": [
-      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Inputs, source dictionary, and reproducibility checks</span>"
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Inputs, source dictionary, and reproducibility checks</span>"
     ]
   },
   {
     "objectID": "99-inputs-and-checks.html#exact-workbook-layout",
     "href": "99-inputs-and-checks.html#exact-workbook-layout",
-    "title": "Inputs, source dictionary, and reproducibility checks",
+    "title": "Appendix A — Inputs, source dictionary, and reproducibility checks",
     "section": "",
     "text": "Sheet\nHeader / data start\nRole\n\n\n\n\nTable S1\nField names row 3; data row 4\n1,018 recruited records\n\n\nTable S2\nField names row 3; data row 4\n675 source-defined health-screened records\n\n\nTable S3\nField names row 3; data row 4\n613 screened records with age and sex\n\n\nTable S9\nHeader row 2; data row 3\nProcessed genus-relative-abundance table with matching sample IDs\n\n\n\n\n\n\n\n\n\n\n\n\nSource field\nDerived field\nInterpretation\n\n\n\n\nFirst metadata column\nsample_id\nSource sample identifier; not an independently verified donor key\n\n\nAge\nage_years\nRecorded age in years; adult rule ≥18\n\n\nSex\nsex_recorded\nPreserve Female/Male as source labels; new labels trigger review\n\n\nBMI\nbmi\nSupplied covariate; completeness does not validate measurement\n\n\nProvince\nprovince\nGeographic metadata; 25 selected adults lack values\n\n\nSmoking\nsmoking\nRecorded category\n\n\nDrug\ndrug_recorded\nLiteral None retained as an answer",
     "crumbs": [
-      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Inputs, source dictionary, and reproducibility checks</span>"
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Inputs, source dictionary, and reproducibility checks</span>"
     ]
   },
   {
     "objectID": "99-inputs-and-checks.html#evidence-provenance",
     "href": "99-inputs-and-checks.html#evidence-provenance",
-    "title": "Inputs, source dictionary, and reproducibility checks",
+    "title": "Appendix A — Inputs, source dictionary, and reproducibility checks",
     "section": "Evidence provenance",
     "text": "Evidence provenance\ndata/source/provenance.tsv records the exact source URL, UTC retrieval time, byte size, SHA-256 and role of every source file. The publisher supplementary index establishes the workbook download URL. The XML article provides methods and data availability. Archived contrast candidates retain their original earlier retrieval dates.\nThe workbook is credited to Wu et al. (2024), DOI 10.3389/fmicb.2024.1412991. Preserve their attribution and the source license when reusing it. The full workbook is bundled in the project ZIP; the HTML website publishes compact derived tables instead.",
     "crumbs": [
-      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Inputs, source dictionary, and reproducibility checks</span>"
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Inputs, source dictionary, and reproducibility checks</span>"
     ]
   },
   {
     "objectID": "99-inputs-and-checks.html#what-the-checks-reject",
     "href": "99-inputs-and-checks.html#what-the-checks-reject",
-    "title": "Inputs, source dictionary, and reproducibility checks",
+    "title": "Appendix A — Inputs, source dictionary, and reproducibility checks",
     "section": "What the checks reject",
     "text": "What the checks reject\nThe preparation script stops on changed source hashes, schema changes, duplicate/missing sample identifiers, implausible or unrecognized ages, unexpected sex labels, conflicting shared metadata, mismatched subset/feature IDs, and unexpected archive mappings. It does not coerce unknown labels into Female or Male.\nThe independent verifier uses openpyxl and standard Python counters rather than importing the preparation code. It also checks figure/output hashes; altering generated outputs without regenerating the record fails verification.",
     "crumbs": [
-      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Inputs, source dictionary, and reproducibility checks</span>"
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Inputs, source dictionary, and reproducibility checks</span>"
     ]
   },
   {
     "objectID": "99-inputs-and-checks.html#why-the-stages-differ",
     "href": "99-inputs-and-checks.html#why-the-stages-differ",
-    "title": "Inputs, source dictionary, and reproducibility checks",
+    "title": "Appendix A — Inputs, source dictionary, and reproducibility checks",
     "section": "Why the stages differ",
     "text": "Why the stages differ\nSelection uses S3 adults with defined metadata, not all archive records. Completeness is reported separately for S1, S2, and selected adults so filtering cannot conceal the original missingness. The six plotted age/sex cells total 280, while the all-S1 decision table totals 1,018.\nAge bands are [18,40), [40,60), and [60,100) for descriptive plotting. They do not prescribe the model for a future age/sex analysis or establish power for interactions.",
     "crumbs": [
-      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Inputs, source dictionary, and reproducibility checks</span>"
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Inputs, source dictionary, and reproducibility checks</span>"
     ]
   },
   {
     "objectID": "99-inputs-and-checks.html#reproduction-environment",
     "href": "99-inputs-and-checks.html#reproduction-environment",
-    "title": "Inputs, source dictionary, and reproducibility checks",
+    "title": "Appendix A — Inputs, source dictionary, and reproducibility checks",
     "section": "Reproduction environment",
     "text": "Reproduction environment\ndata/derived/environment.json records the Python, platform, pandas, numpy, matplotlib and openpyxl versions used. generated-checksums.tsv records exact output hashes. The logical tables and selection should reproduce under the declared requirements; PNG/SVG bytes can differ with graphics-library or font versions, so regeneration writes a new local hash record.",
     "crumbs": [
-      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Inputs, source dictionary, and reproducibility checks</span>"
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Inputs, source dictionary, and reproducibility checks</span>"
     ]
   },
   {
     "objectID": "99-inputs-and-checks.html#search-limitations",
     "href": "99-inputs-and-checks.html#search-limitations",
-    "title": "Inputs, source dictionary, and reproducibility checks",
+    "title": "Appendix A — Inputs, source dictionary, and reproducibility checks",
     "section": "Search limitations",
     "text": "Search limitations\nThe broad Europe PMC query is recorded with its first-page cap and total hits. The focused title query verifies the identified article. The example does not claim that every broad-query hit was screened or that the shortlist is exhaustive. The two infant-related contrasts are inherited examples, not new broad-query hits.",
     "crumbs": [
-      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Inputs, source dictionary, and reproducibility checks</span>"
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Inputs, source dictionary, and reproducibility checks</span>"
     ]
   },
   {
     "objectID": "99-inputs-and-checks.html#my-study",
     "href": "99-inputs-and-checks.html#my-study",
-    "title": "Inputs, source dictionary, and reproducibility checks",
+    "title": "Appendix A — Inputs, source dictionary, and reproducibility checks",
     "section": "My study",
     "text": "My study\nThe extraction code is specific to these verified source sheets. Another dataset needs its own source mapping and checks. The blank templates support other assays and repositories without forcing their identifiers through a sequence-archive-only scoring script.",
     "crumbs": [
-      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Inputs, source dictionary, and reproducibility checks</span>"
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Inputs, source dictionary, and reproducibility checks</span>"
+    ]
+  },
+  {
+    "objectID": "99-inputs-and-checks.html#using-ai-with-supporting-evidence",
+    "href": "99-inputs-and-checks.html#using-ai-with-supporting-evidence",
+    "title": "Appendix A — Inputs, source dictionary, and reproducibility checks",
+    "section": "Using AI with supporting evidence",
+    "text": "Using AI with supporting evidence\nEach prompt needs a clear task and relevant evidence. Attach the corresponding files or paste clearly labeled excerpts.\n\n\n\n\n\nflowchart TD\n    A[\"Define the question and task\"] --&gt; B[\"Attach relevant files or excerpts\"]\n    B --&gt; C[\"Ask AI to review the supplied evidence\"]\n    C --&gt; D[\"Check claims against original sources\"]\n    D --&gt; E{\"Is the evidence sufficient?\"}\n    E --&gt;|Yes| F[\"Record the decision and limitations\"]\n    E --&gt;|No| B\n\n\n\n\n\n\n\nWhat to provide\n\n\n\n\n\n\n\n\nDiscovery step\nSupporting material\nHuman check\n\n\n\n\nDescribe the need\nResearch question and dataset brief\nRequirements match the intended research\n\n\nFind candidates\nBrief, search terms, and search log\nStudies and source links exist\n\n\nInspect evidence\nStudy methods, metadata, and field definitions\nClaims match the original records\n\n\nCompare suitability\nBrief and candidate comparison table\nJudgments follow documented evidence\n\n\nChoose and verify\nSample decisions and verification output\nSelected samples meet the criteria\n\n\nExplain the choice\nDraft report and supporting tables\nConclusions reflect the evidence and limitations\n\n\n\n\n\nInstruction to include with each prompt\nUse the attached files and supplied excerpts as evidence. Identify the file, table, or field supporting each factual claim. Flag missing information rather than filling gaps with assumptions.\n\n\n\n\n\n\nProvide focused evidence\n\n\n\nAttach only the material needed for the task; the complete project ZIP is usually unnecessary. For tables, include column definitions and missing-value conventions. Metadata figures describe coverage and missingness; they do not establish microbiome associations.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Inputs, source dictionary, and reproducibility checks</span>"
     ]
   },
   {
     "objectID": "999-references.html",
     "href": "999-references.html",
-    "title": "References and original evidence",
+    "title": "Appendix B — References and original evidence",
     "section": "",
     "text": "Main worked example\nWu J., Shen H., Lv Y., He J., Xie X., Xu Z., Yang P., Qian W., Bai T., and Hou X. (2024). Age over sex: evaluating gut microbiota differences in healthy Chinese populations. Frontiers in Microbiology 15:1412991. DOI: 10.3389/fmicb.2024.1412991. PMC full text.\nSources used directly: article methods and data availability; public supplementary Table_1.XLSX, sheets S1, S2, S3 and S9; publisher supplementary index. Credit for the original data belongs to the authors. The article states a CC BY license; preserve source attribution when reusing the supplementary material.",
     "crumbs": [
-      "<span class='chapter-number'>12</span>  <span class='chapter-title'>References and original evidence</span>"
+      "Appendices",
+      "<span class='chapter-number'>B</span>  <span class='chapter-title'>References and original evidence</span>"
     ]
   },
   {
     "objectID": "999-references.html#main-worked-example",
     "href": "999-references.html#main-worked-example",
-    "title": "References and original evidence",
+    "title": "Appendix B — References and original evidence",
     "section": "",
     "text": "PRJNA1114722, BioProject.\nPRJNA1114722, original ENA project XML.\nENA run report: exact request and source response in data/source/provenance.tsv and PRJNA1114722-runs.tsv.",
     "crumbs": [
-      "<span class='chapter-number'>12</span>  <span class='chapter-title'>References and original evidence</span>"
+      "Appendices",
+      "<span class='chapter-number'>B</span>  <span class='chapter-title'>References and original evidence</span>"
     ]
   },
   {
     "objectID": "999-references.html#contrast-candidates",
     "href": "999-references.html#contrast-candidates",
-    "title": "References and original evidence",
+    "title": "Appendix B — References and original evidence",
     "section": "Contrast candidates",
     "text": "Contrast candidates\n\nPRJNA802976, ENA project XML: infancy and systemic antibiotic treatment. Excluded for the adult objective.\nPRJNA322554, ENA project XML: early infant microbiome and maternal diet, with maternal and infant sampling described. Eligible maternal baseline status was not established in this review.",
     "crumbs": [
-      "<span class='chapter-number'>12</span>  <span class='chapter-title'>References and original evidence</span>"
+      "Appendices",
+      "<span class='chapter-number'>B</span>  <span class='chapter-title'>References and original evidence</span>"
     ]
   },
   {
     "objectID": "999-references.html#primary-documentation",
     "href": "999-references.html#primary-documentation",
-    "title": "References and original evidence",
+    "title": "Appendix B — References and original evidence",
     "section": "Primary documentation",
     "text": "Primary documentation\n\nEurope PMC REST services: literature queries and source retrieval.\nENA Portal API: archive metadata fields and queries.\nNCBI BioSample: biological source records.\nNCBI SRA documentation: study, experiment and run records.\nQuarto books: HTML book generation.\npandas read_excel: explicit header and missing-value handling.\n\nExact source bytes, hashes and retrieval dates are retained with the project. These references support discovery and metadata interpretation, not a claim that this exercise reproduced the paper’s biological results.",
     "crumbs": [
-      "<span class='chapter-number'>12</span>  <span class='chapter-title'>References and original evidence</span>"
+      "Appendices",
+      "<span class='chapter-number'>B</span>  <span class='chapter-title'>References and original evidence</span>"
     ]
   }
 ]

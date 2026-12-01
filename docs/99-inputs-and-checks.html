@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Inputs, source dictionary, and reproducibility checks – AI-Assisted Dataset Discovery</title>
+<title>Appendix A — Inputs, source dictionary, and reproducibility checks – AI-Assisted Dataset Discovery</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -41,7 +41,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9b98f18118eee809be1c051eb5cc78e4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-485d01fc63b59abcd3ee1bf1e8e2748d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -69,6 +69,11 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<meta name="mermaid-theme" content="forest">
+<script src="site_libs/quarto-diagram/mermaid.min.js"></script>
+<script src="site_libs/quarto-diagram/mermaid-init.js"></script>
+<link href="site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
 
 
 <link rel="stylesheet" href="assets/css/cdi.css">
@@ -83,7 +88,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./99-inputs-and-checks.html"><span class="chapter-title">Inputs, source dictionary, and reproducibility checks</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./99-inputs-and-checks.html">Appendices</a></li><li class="breadcrumb-item"><a href="./99-inputs-and-checks.html"><span class="chapter-title">Inputs, source dictionary, and reproducibility checks</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -172,16 +177,27 @@ ul.task-list li input[type="checkbox"] {
   <a href="./07-my-study.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Apply the six steps to my study</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Appendices</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./99-inputs-and-checks.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Inputs, source dictionary, and reproducibility checks</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./999-references.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">References and original evidence</span></a>
   </div>
 </li>
+      </ul>
+  </li>
     </ul>
     </div>
 </nav>
@@ -191,7 +207,7 @@ ul.task-list li input[type="checkbox"] {
         <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">Table of contents</h2>
    
-  <ul class="collapse">
+  <ul>
   <li><a href="#exact-workbook-layout" id="toc-exact-workbook-layout" class="nav-link active" data-scroll-target="#exact-workbook-layout">Exact workbook layout</a></li>
   <li><a href="#evidence-provenance" id="toc-evidence-provenance" class="nav-link" data-scroll-target="#evidence-provenance">Evidence provenance</a></li>
   <li><a href="#what-the-checks-reject" id="toc-what-the-checks-reject" class="nav-link" data-scroll-target="#what-the-checks-reject">What the checks reject</a></li>
@@ -199,15 +215,20 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#reproduction-environment" id="toc-reproduction-environment" class="nav-link" data-scroll-target="#reproduction-environment">Reproduction environment</a></li>
   <li><a href="#search-limitations" id="toc-search-limitations" class="nav-link" data-scroll-target="#search-limitations">Search limitations</a></li>
   <li><a href="#my-study" id="toc-my-study" class="nav-link" data-scroll-target="#my-study">My study</a></li>
+  <li><a href="#using-ai-with-supporting-evidence" id="toc-using-ai-with-supporting-evidence" class="nav-link" data-scroll-target="#using-ai-with-supporting-evidence">Using AI with supporting evidence</a>
+  <ul class="collapse">
+  <li><a href="#what-to-provide" id="toc-what-to-provide" class="nav-link" data-scroll-target="#what-to-provide">What to provide</a></li>
+  <li><a href="#instruction-to-include-with-each-prompt" id="toc-instruction-to-include-with-each-prompt" class="nav-link" data-scroll-target="#instruction-to-include-with-each-prompt">Instruction to include with each prompt</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
-<header id="title-block-header" class="quarto-title-block default">
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./99-inputs-and-checks.html">Appendices</a></li><li class="breadcrumb-item"><a href="./99-inputs-and-checks.html"><span class="chapter-title">Inputs, source dictionary, and reproducibility checks</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-title">Inputs, source dictionary, and reproducibility checks</span></h1>
+<h1 class="title">Appendix A — Inputs, source dictionary, and reproducibility checks</h1>
 </div>
 
 
@@ -343,8 +364,96 @@ ul.task-list li input[type="checkbox"] {
 <section id="my-study" class="level2">
 <h2 class="anchored" data-anchor-id="my-study">My study</h2>
 <p>The extraction code is specific to these verified source sheets. Another dataset needs its own source mapping and checks. The blank templates support other assays and repositories without forcing their identifiers through a sequence-archive-only scoring script.</p>
+</section>
+<section id="using-ai-with-supporting-evidence" class="level2">
+<h2 class="anchored" data-anchor-id="using-ai-with-supporting-evidence">Using AI with supporting evidence</h2>
+<p>Each prompt needs a clear task and relevant evidence. Attach the corresponding files or paste clearly labeled excerpts.</p>
+<div class="cell" data-eval="true" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart TD
+    A["Define the question and task"] --&gt; B["Attach relevant files or excerpts"]
+    B --&gt; C["Ask AI to review the supplied evidence"]
+    C --&gt; D["Check claims against original sources"]
+    D --&gt; E{"Is the evidence sufficient?"}
+    E --&gt;|Yes| F["Record the decision and limitations"]
+    E --&gt;|No| B
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<section id="what-to-provide" class="level3">
+<h3 class="anchored" data-anchor-id="what-to-provide">What to provide</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Discovery step</th>
+<th>Supporting material</th>
+<th>Human check</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Describe the need</td>
+<td>Research question and dataset brief</td>
+<td>Requirements match the intended research</td>
+</tr>
+<tr class="even">
+<td>Find candidates</td>
+<td>Brief, search terms, and search log</td>
+<td>Studies and source links exist</td>
+</tr>
+<tr class="odd">
+<td>Inspect evidence</td>
+<td>Study methods, metadata, and field definitions</td>
+<td>Claims match the original records</td>
+</tr>
+<tr class="even">
+<td>Compare suitability</td>
+<td>Brief and candidate comparison table</td>
+<td>Judgments follow documented evidence</td>
+</tr>
+<tr class="odd">
+<td>Choose and verify</td>
+<td>Sample decisions and verification output</td>
+<td>Selected samples meet the criteria</td>
+</tr>
+<tr class="even">
+<td>Explain the choice</td>
+<td>Draft report and supporting tables</td>
+<td>Conclusions reflect the evidence and limitations</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="instruction-to-include-with-each-prompt" class="level3">
+<h3 class="anchored" data-anchor-id="instruction-to-include-with-each-prompt">Instruction to include with each prompt</h3>
+<p>Use the attached files and supplied excerpts as evidence. Identify the file, table, or field supporting each factual claim. Flag missing information rather than filling gaps with assumptions.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Provide focused evidence">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Provide focused evidence
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Attach only the material needed for the task; the complete project ZIP is usually unnecessary. For tables, include column definitions and missing-value conventions. Metadata figures describe coverage and missingness; they do not establish microbiome associations.</p>
+</div>
+</div>
 
 
+</section>
 </section>
 
 </main> <!-- /main -->
@@ -434,11 +543,8 @@ ul.task-list li input[type="checkbox"] {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
-            // target, if specified
-            link.setAttribute("target", "_blank");
-            if (link.getAttribute("rel") === null) {
-              link.setAttribute("rel", "noopener");
-            }
+            // default icon
+            link.classList.add("external");
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
@@ -769,4 +875,5 @@ ul.task-list li input[type="checkbox"] {
 
 
 
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>
