@@ -1,0 +1,39 @@
+---
+title: "3. Inspect the evidence"
+---
+
+## Read the source at three levels
+
+1. **Study:** recruitment, health screening, specimen type, assay, and design in the paper and supplementary methods.
+2. **Sample:** actual ages, recorded sex, screened-subset membership, identifiers, and missing values in the workbook.
+3. **Measurement:** matching metadata IDs to processed microbial features and/or archived runs.
+
+For PRJNA1114722, the paper describes 16S V3–V4 stool sequencing. It distinguishes the recruited cohort, a health-screened subset, and a further subset with age and sex information. The selected dataset must be defined at the sample level; downloading a whole project would not enforce adult eligibility.
+
+## Read the tables before applying filters
+
+The extraction script records the exact source sheet and header fields. Open the [input dictionary](99-inputs-and-checks.qmd) and the source provenance record. The original workbook remains unchanged.
+
+The age/sex figures on the [preview page](00-preview-the-selection.qmd) are descriptive selection checks. A similar number of samples in broad age bands can still hide poor overlap between recorded sex categories.
+
+## Check the meaning of a value
+
+| Observation | Allowed interpretation | Interpretation requiring more evidence |
+|---|---|---|
+| Age present | A recorded age can support adult screening | Age is free from measurement or transcription error |
+| Sex label present | The supplied category can be preserved | A particular biological or identity definition was measured |
+| Member of authors' healthy subset | Meets their reported screening process | Universally healthy or population representative |
+| ID in microbial feature table | Measurement-to-metadata linkage is possible | Reprocessed reads are valid or an association is significant |
+| Run mapped to a sample alias | A repository link exists | Every run is an independent participant |
+
+## Use completeness as a diagnostic
+
+Count missing fields before filtering and after selecting adults. Report the denominator. If completeness is calculated only after removing incomplete records, a 100% bar describes the selected subset rather than the original cohort.
+
+## AI assistance
+
+> Use only these source excerpts and metadata headers. List supported facts, missing information, and possible contradictions with the dataset brief. For every conclusion, name the source field or passage. Preserve the authors' definition of healthy and flag ambiguous sex labels or sample identifiers.
+
+**Human check:** compare claims with the workbook and original methods. Record uncertainty rather than filling gaps with assumptions.
+
+**Output:** an evidence table and metadata coverage figures. Continue to [Compare suitability](04-compare-suitability.qmd).

@@ -1,5 +1,0 @@
-candidate_id	source	title_or_record_name	accession	publication_id	organism	sample_context	data_type	repository_link_or_accession	screening_decision	screening_reason	priority_level	notes
-CAND001	NCBI BioProject	Healthy human gut microbiome case-study BioProject	PRJNA802976		Human	Gut or stool microbiome	Microbiome sequencing	PRJNA802976	include	Matches organism, sample context, data type, public accession, and CDI-DAS readiness	primary	Prioritized case-study BioProject
-CAND002	NCBI SRA	Primary PRJNA802976 test run	SRR17868090		Human	Gut or stool microbiome	Microbiome sequencing	SRR17868090	include	Test run from prioritized BioProject suitable for acquisition validation	primary	Primary test subset
-CAND003	NCBI SRA	Primary PRJNA802976 test run	SRR17868091		Human	Gut or stool microbiome	Microbiome sequencing	SRR17868091	include	Test run from prioritized BioProject suitable for acquisition validation	primary	Primary test subset
-CAND004	NCBI SRA	Primary PRJNA802976 test run	SRR17868092		Human	Gut or stool microbiome	Microbiome sequencing	SRR17868092	include	Test run from prioritized BioProject suitable for acquisition validation	primary	Primary test subset

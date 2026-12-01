@@ -1,0 +1,46 @@
+---
+title: "2. Find candidates"
+---
+
+## Search for evidence, not a promising title alone
+
+Start with a few concept groups and adapt the syntax to the source:
+
+| Concept | Search terms to explore |
+|---|---|
+| Biological context | gut microbiome, gut microbiota, stool, fecal, faecal |
+| Population | human, adult, healthy |
+| Metadata needed | age, sex, demographic, supplementary metadata |
+| Data source | BioProject, SRA, ENA, supplementary table |
+
+Use a literature search to find descriptions and supplementary metadata, then follow the stated accession into a sequence archive. A repository-first search can also find studies missing from a title/abstract query. Do not require every eligibility fact to appear in the title: screen the original evidence later.
+
+## A bounded, recorded search
+
+The bundled search evidence records the exact Europe PMC query, timestamp, response, result count, and page size. It is a limited first-pass search for a teaching example, not an exhaustive systematic review. Query syntax and retrieval caps matter.
+
+A source-linked result leads to Wu et al. (2024), *Age over sex: evaluating gut microbiota differences in healthy Chinese populations*, DOI [10.3389/fmicb.2024.1412991](https://doi.org/10.3389/fmicb.2024.1412991). Its data availability statement names **PRJNA1114722**. That is a reason to investigate, not yet a reason to include.
+
+[Open the paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC11224521/) · [Open the project](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1114722)
+
+## Build a small comparison set
+
+| Candidate | How it entered the example | Initial question |
+|---|---|---|
+| PRJNA1114722 | Targeted literature discovery and accession follow-up | Can the screened adults and their microbiome IDs be recovered? |
+| PRJNA802976 | Inherited candidate from the earlier guide | Does an infant antibiotic study meet an adult brief? |
+| PRJNA322554 | Inherited comparison from the earlier guide | Can maternal samples be separated and their eligibility verified? |
+
+The inherited candidates are explicitly not described as hits from the new search. They are useful contrasts for learning how to reject or leave unresolved a superficially relevant project.
+
+## Avoid counting the same study twice
+
+A paper, BioProject, ENA study alias, sample accession, and run accession can refer to linked parts of one study. Record their relationships. Reused cohorts across publications also require reconciliation; distinct accessions alone do not establish independence.
+
+## AI assistance
+
+> Suggest a small set of literature and repository queries for this dataset brief. Explain what each query may miss. For any proposed candidate, provide a verifiable source link and mark unverified claims. Do not assume that “control” means healthy or that a public accession proves suitability.
+
+**Human check:** open every proposed source, record the actual query and date, and keep raw search evidence. Do not paste AI-generated accession lists into the selection table without checking them.
+
+**Output:** a [search log](templates/search-log.tsv) and source-linked shortlist. Continue to [Inspect the evidence](03-inspect-the-evidence.qmd).

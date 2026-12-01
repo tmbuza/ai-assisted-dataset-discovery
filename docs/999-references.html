@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>references – CDI Systematic Dataset Discovery</title>
+<title>References and original evidence – AI-Assisted Dataset Discovery</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -30,7 +30,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./09-case-study-healthy-human-gut-microbiome.html" rel="prev">
+<link href="./99-inputs-and-checks.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
@@ -40,7 +40,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-231ef2f9d4ce3268f31ef752336c15d2.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-9b98f18118eee809be1c051eb5cc78e4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -68,7 +68,6 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
-<style>html{ scroll-behavior: smooth; }</style>
 
 
 <link rel="stylesheet" href="assets/css/cdi.css">
@@ -83,7 +82,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./999-references.html">Reference</a></li><li class="breadcrumb-item"><a href="./999-references.html"><span class="chapter-title">999-references.html</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./999-references.html"><span class="chapter-title">References and original evidence</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -98,7 +97,10 @@ ul.task-list li input[type="checkbox"] {
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
-      <a href="./">CDI Systematic Dataset Discovery</a> 
+      <a href="./">AI-Assisted Dataset Discovery</a> 
+        <div class="sidebar-tools-main">
+    <a href="https://github.com/tmbuza/ai-assisted-dataset-discovery" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+</div>
     </div>
       </div>
         <div class="mt-2 flex-shrink-0 align-items-center">
@@ -110,13 +112,23 @@ ul.task-list li input[type="checkbox"] {
     <ul class="list-unstyled mt-1">
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">index.html</span></a>
+  <a href="./index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">AI-Assisted Dataset Discovery</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./00-get-started.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Get started</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./00-preview-the-selection.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Preview: what a justified selection looks like</span></a>
   </div>
 </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
- <span class="menu-text">Foundation</span></a>
+ <span class="menu-text">Worked example: age, sex, and the healthy adult gut microbiome</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -124,118 +136,73 @@ ul.task-list li input[type="checkbox"] {
       <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./00-preface-and-overview.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Preface and Overview</span></a>
+  <a href="./01-describe-the-need.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1. Describe the need</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./01-why-dataset-discovery-matters.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Why Dataset Discovery Matters</span></a>
+  <a href="./02-find-candidates.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2. Find candidates</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./02-research-questions-and-objectives.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Research Questions and Objectives</span></a>
+  <a href="./03-inspect-the-evidence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">3. Inspect the evidence</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./04-compare-suitability.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">4. Compare suitability</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05-choose-and-verify.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">5. Choose and verify</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./06-explain-the-choice.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">6. Explain the choice</span></a>
   </div>
 </li>
       </ul>
   </li>
-        <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
- <span class="menu-text">Discovery System</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
-      </div>
-      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
-          <li class="sidebar-item">
+        <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./03-data-sources-and-repositories.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Data Sources and Repositories</span></a>
+  <a href="./07-my-study.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Apply the six steps to my study</span></a>
   </div>
 </li>
-          <li class="sidebar-item">
+        <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./04-search-strategy-development.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Search Strategy Development</span></a>
+  <a href="./99-inputs-and-checks.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Inputs, source dictionary, and reproducibility checks</span></a>
   </div>
 </li>
-          <li class="sidebar-item">
+        <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./05-eligibility-criteria.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Eligibility Criteria</span></a>
+  <a href="./999-references.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">References and original evidence</span></a>
   </div>
 </li>
-      </ul>
-  </li>
-        <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
- <span class="menu-text">Screening and Prioritization</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
-      </div>
-      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./06-dataset-screening.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Dataset Screening</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./07-study-prioritization.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Study Prioritization</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./08-included-study-assembly.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Included Study Assembly</span></a>
-  </div>
-</li>
-      </ul>
-  </li>
-        <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
- <span class="menu-text">Case Study</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
-      </div>
-      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./09-case-study-healthy-human-gut-microbiome.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Case Study: Healthy Human Gut Microbiome</span></a>
-  </div>
-</li>
-      </ul>
-  </li>
-        <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
- <span class="menu-text">Reference</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
-      </div>
-      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./999-references.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">999-references.html</span></a>
-  </div>
-</li>
-      </ul>
-  </li>
     </ul>
     </div>
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul class="collapse">
+  <li><a href="#main-worked-example" id="toc-main-worked-example" class="nav-link active" data-scroll-target="#main-worked-example">Main worked example</a></li>
+  <li><a href="#contrast-candidates" id="toc-contrast-candidates" class="nav-link" data-scroll-target="#contrast-candidates">Contrast candidates</a></li>
+  <li><a href="#primary-documentation" id="toc-primary-documentation" class="nav-link" data-scroll-target="#primary-documentation">Primary documentation</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./999-references.html">Reference</a></li><li class="breadcrumb-item"><a href="./999-references.html"><span class="chapter-title">999-references.html</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
+<h1 class="title"><span class="chapter-title">References and original evidence</span></h1>
 </div>
 
 
@@ -243,12 +210,6 @@ ul.task-list li input[type="checkbox"] {
 <div class="quarto-title-meta">
 
     
-    <div>
-    <div class="quarto-title-meta-heading">Published</div>
-    <div class="quarto-title-meta-contents">
-      <p class="date">Jun 2026</p>
-    </div>
-  </div>
   
     
   </div>
@@ -258,8 +219,37 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<section id="main-worked-example" class="level2">
+<h2 class="anchored" data-anchor-id="main-worked-example">Main worked example</h2>
+<p>Wu J., Shen H., Lv Y., He J., Xie X., Xu Z., Yang P., Qian W., Bai T., and Hou X. (2024). <em>Age over sex: evaluating gut microbiota differences in healthy Chinese populations.</em> Frontiers in Microbiology 15:1412991. <a href="https://doi.org/10.3389/fmicb.2024.1412991">DOI: 10.3389/fmicb.2024.1412991</a>. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11224521/">PMC full text</a>.</p>
+<p>Sources used directly: article methods and data availability; public supplementary Table_1.XLSX, sheets S1, S2, S3 and S9; <a href="https://www.frontiersin.org/api/v4/articles/1412991/supplemental-data">publisher supplementary index</a>. Credit for the original data belongs to the authors. The article states a CC BY license; preserve source attribution when reusing the supplementary material.</p>
+<ul>
+<li><a href="https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1114722">PRJNA1114722, BioProject</a>.</li>
+<li><a href="https://www.ebi.ac.uk/ena/browser/api/xml/PRJNA1114722">PRJNA1114722, original ENA project XML</a>.</li>
+<li>ENA run report: exact request and source response in <code>data/source/provenance.tsv</code> and <code>PRJNA1114722-runs.tsv</code>.</li>
+</ul>
+</section>
+<section id="contrast-candidates" class="level2">
+<h2 class="anchored" data-anchor-id="contrast-candidates">Contrast candidates</h2>
+<ul>
+<li><a href="https://www.ebi.ac.uk/ena/browser/api/xml/PRJNA802976">PRJNA802976, ENA project XML</a>: infancy and systemic antibiotic treatment. Excluded for the adult objective.</li>
+<li><a href="https://www.ebi.ac.uk/ena/browser/api/xml/PRJNA322554">PRJNA322554, ENA project XML</a>: early infant microbiome and maternal diet, with maternal and infant sampling described. Eligible maternal baseline status was not established in this review.</li>
+</ul>
+</section>
+<section id="primary-documentation" class="level2">
+<h2 class="anchored" data-anchor-id="primary-documentation">Primary documentation</h2>
+<ul>
+<li><a href="https://europepmc.org/RestfulWebService">Europe PMC REST services</a>: literature queries and source retrieval.</li>
+<li><a href="https://www.ebi.ac.uk/ena/portal/api/">ENA Portal API</a>: archive metadata fields and queries.</li>
+<li><a href="https://www.ncbi.nlm.nih.gov/biosample/">NCBI BioSample</a>: biological source records.</li>
+<li><a href="https://www.ncbi.nlm.nih.gov/sra/docs/">NCBI SRA documentation</a>: study, experiment and run records.</li>
+<li><a href="https://quarto.org/docs/books/">Quarto books</a>: HTML book generation.</li>
+<li><a href="https://pandas.pydata.org/docs/reference/api/pandas.read_excel.html">pandas read_excel</a>: explicit header and missing-value handling.</li>
+</ul>
+<p>Exact source bytes, hashes and retrieval dates are retained with the project. These references support discovery and metadata interpretation, not a claim that this exercise reproduced the paper’s biological results.</p>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -334,7 +324,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/datasetdiscovery\.complexdatainsights\.com");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -348,8 +338,11 @@ ul.task-list li input[type="checkbox"] {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
-            // default icon
-            link.classList.add("external");
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
@@ -665,8 +658,8 @@ ul.task-list li input[type="checkbox"] {
   </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="./09-case-study-healthy-human-gut-microbiome.html" class="pagination-link" aria-label="Case Study: Healthy Human Gut Microbiome">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Case Study: Healthy Human Gut Microbiome</span></span>
+      <a href="./99-inputs-and-checks.html" class="pagination-link" aria-label="Inputs, source dictionary, and reproducibility checks">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Inputs, source dictionary, and reproducibility checks</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
@@ -677,5 +670,4 @@ ul.task-list li input[type="checkbox"] {
 
 
 
-<script src="site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

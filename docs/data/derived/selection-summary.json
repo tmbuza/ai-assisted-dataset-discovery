@@ -1,0 +1,58 @@
+{
+  "study": "PRJNA1114722",
+  "source_sheets": {
+    "S1": 1018,
+    "S2": 675,
+    "S3": 613,
+    "S9_sample_ids": 613
+  },
+  "selected_adult_records": 280,
+  "sex_counts": {
+    "Male": 157,
+    "Female": 123
+  },
+  "age_min": 18.0,
+  "age_max": 99.0,
+  "age_band_sex_counts": [
+    {
+      "age_group": "18\u201339",
+      "sex_recorded": "Female",
+      "n": 27
+    },
+    {
+      "age_group": "18\u201339",
+      "sex_recorded": "Male",
+      "n": 55
+    },
+    {
+      "age_group": "40\u201359",
+      "sex_recorded": "Female",
+      "n": 56
+    },
+    {
+      "age_group": "40\u201359",
+      "sex_recorded": "Male",
+      "n": 53
+    },
+    {
+      "age_group": "60\u201399",
+      "sex_recorded": "Female",
+      "n": 40
+    },
+    {
+      "age_group": "60\u201399",
+      "sex_recorded": "Male",
+      "n": 49
+    }
+  ],
+  "decision_counts": {
+    "exclude": 676,
+    "include": 280,
+    "review": 62
+  },
+  "verified_raw_mapping_records": 280,
+  "verified_genus_mapping_records": 280,
+  "separate_participant_id_verified": false,
+  "scope": "Dataset discovery; no sequence download or microbiome association analysis",
+  "generated_at_utc": "2026-12-01T15:25:53.080065+00:00"
+}

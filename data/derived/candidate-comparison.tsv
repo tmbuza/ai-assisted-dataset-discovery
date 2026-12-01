@@ -1,0 +1,4 @@
+accession	decision	provenance	reason	evidence	reviewer	date
+PRJNA1114722	selected subset	Public paper and workbook; original ENA mapping	280 adults; age/sex complete; exact S9 and archive ID linkage; retain source-defined healthy limits	data/source/Table_1.XLSX; data/source/PRJNA1114722-runs.tsv	Guide source audit (AI-assisted)	2026-12-01
+PRJNA802976	exclude	Inherited contrast candidate	Infant antibiotic objective conflicts with the adult brief	data/source/PRJNA802976.xml	Guide source audit (AI-assisted)	2026-12-01
+PRJNA322554	review	Inherited contrast candidate	Maternal and infant sampling; eligible maternal health/metadata subset not verified	data/source/PRJNA322554.xml	Guide source audit (AI-assisted)	2026-12-01

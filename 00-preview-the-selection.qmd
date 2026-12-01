@@ -1,0 +1,56 @@
+---
+title: "Preview: what a justified selection looks like"
+---
+
+## A question, a candidate, and a verified sample subset
+
+The example asks whether public data could support an observational study of age- and sex-associated stool microbiome composition among adults described as healthy by the original authors.
+
+**Selected study:** Wu et al. (2024), PRJNA1114722. **Selected subset:** 280 sample records from Table S3 with age ≥18: 123 recorded Female and 157 Male, ages 18–99. Each selected ID matches a row in the supplied genus table (S9) and exactly one sample alias/run in the bundled ENA report.
+
+This is a justified choice for the bounded learning exercise. It is not a claim that the study represents all healthy adults or that either variable has a demonstrated microbial effect in this guide.
+
+[Download the eligible metadata](data/derived/eligible-adults.tsv) · [Sample identifiers](data/derived/selected-sample-ids.txt) · [Archive run identifiers](data/derived/selected-run-accessions.txt)
+
+## 1. Does age coverage overlap by recorded sex?
+
+![Age distribution of the 280 selected adult sample records, split by recorded Female and Male categories.](assets/figures/age-distribution-by-sex.png){#fig-age width=100%}
+
+**What it shows:** observed adult age coverage using the same five-year bins and count scale. Counts differ partly because the sex categories have different sample totals.
+
+**Selection implication:** inspect sparse ages and overlap before promising a joint age/sex analysis. The plot is not a test of microbial variation, and cross-sectional age differences do not establish within-person aging.
+
+## 2. Which age/sex cells are sparse?
+
+![Counts of selected adult sample records by three descriptive age bands and recorded sex.](assets/figures/age-group-counts-by-sex.png){#fig-counts width=95%}
+
+| Age band | Female | Male | Total |
+|---|---:|---:|---:|
+| 18–39 | 27 | 55 | 82 |
+| 40–59 | 56 | 53 | 109 |
+| 60–99 | 40 | 49 | 89 |
+| **Total** | **123** | **157** | **280** |
+
+**Selection implication:** younger adults are less balanced by sex than the middle age band. These bands describe coverage; a later analysis may model age continuously. Nonempty cells do not demonstrate adequate statistical power.
+
+## 3. How complete are the metadata?
+
+![Metadata completeness in the recruited cohort, authors’ health-screened subset, and selected adults.](assets/figures/metadata-completeness.png){#fig-completeness width=100%}
+
+**What it shows:** nonmissing values with an explicit denominator for each cohort. All selected adults have age, sex, and BMI, but 25 lack province information. The original recruited cohort contains 60 missing ages and 57 missing sex values; these counts overlap and must not simply be added.
+
+**Important parsing decision:** the literal string `None` in the Drug column is a recorded answer and is retained. `NA`, blanks and declared unknown markers are missing. A populated field is not proof that its value is accurate or clinically verified.
+
+All three figures were generated from the unmodified public supplementary workbook, not from reconstructed publication totals or invented data. PNG and SVG versions are included. [Inspect the underlying counts](data/derived/age-sex-counts.tsv) and [completeness table](data/derived/metadata-completeness.tsv).
+
+## What is verified, and what remains limited?
+
+| Verified in this exercise | Limitation to retain |
+|---|---|
+| Exact age/sex values and adult filtering | No independent clinical verification |
+| Membership in the authors’ screened subset | “Healthy” retains their recruitment and exclusion definition |
+| Exact sample IDs in S9 and ENA | No separate donor key was verified; authors describe individuals |
+| Presence of archived run/file metadata | Sequence files were not downloaded or quality assessed |
+| Coverage by age and recorded sex | No microbial association or causal effect was tested |
+
+Sources: [Wu et al. (2024)](https://doi.org/10.3389/fmicb.2024.1412991), supplementary Tables S1–S3 and S9; dated ENA metadata in `data/source/`. [Start the six-step workflow](01-describe-the-need.qmd).

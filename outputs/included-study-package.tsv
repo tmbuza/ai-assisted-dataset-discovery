@@ -1,6 +1,0 @@
-package_id	accession	accession_type	source	priority_label	screening_decision	downstream_role	cdi_das_readiness	notes
-PKG001	PRJNA802976	BioProject	NCBI BioProject	primary	include	Primary CDI-DAS input	ready	Prioritized healthy human gut microbiome case-study BioProject
-PKG002	SRR17868090	SRA Run	NCBI SRA	primary_test_subset	include	Test subset accession	ready	Primary test run for CDI-DAS acquisition validation
-PKG003	SRR17868091	SRA Run	NCBI SRA	primary_test_subset	include	Test subset accession	ready	Primary test run for CDI-DAS acquisition validation
-PKG004	SRR17868092	SRA Run	NCBI SRA	primary_test_subset	include	Test subset accession	ready	Primary test run for CDI-DAS acquisition validation
-PKG005	PRJNA322554	BioProject	NCBI BioProject	secondary_comparison	review	Secondary comparison	not_primary	Retained for technical contrast and comparison

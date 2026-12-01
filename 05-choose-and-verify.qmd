@@ -1,0 +1,58 @@
+---
+title: "5. Choose and verify"
+---
+
+## State the decision precisely
+
+Select **the 280 adult sample records in Table S3 of Wu et al. (2024), PRJNA1114722**, under the authors' health-screening definition. Both a processed genus-table route and sample-to-run archive linkage have been checked.
+
+| Item | Verified result |
+|---|---:|
+| Recruited sample records, S1 | 1,018 |
+| Authors' health-screened records, S2 | 675 |
+| Complete age/sex records, S3 | 613 |
+| S3 records with age ≥18 | 280 |
+| Recorded Female / Male among selected adults | 123 / 157 |
+| Selected IDs matched to genus Table S9 | 280 |
+| Selected IDs matched to archive aliases/runs | 280 |
+
+The adult band totals independently reproduce the paper's 82, 109, and 89. The sex-specific counts are computed from actual sample metadata rather than inferred from the full cohort's sex totals.
+
+## Check the exact membership
+
+S3 is exactly the subset of S2 with nonmissing age and sex. The selected adults are then `age ≥18`. Shared ages and sex labels agree across S1, S2 and S3. Metadata sample IDs match both S9 IDs and ENA sample aliases exactly; no fuzzy matching, renaming, or order-based join is used.
+
+The decision table covers every S1 record: 280 include, 676 exclude, and 62 review. The exclusions consist of 343 records outside the authors' screened set and 333 screened complete-metadata records below age 18. The 62 screened records lacking age and/or sex remain review because adult eligibility cannot be established. The decision table applies these reasons in that declared order.
+
+The archive contains 613 unique aliases/runs matching all S3 IDs. For the selected 280, preserve the original sample ID, BioSample accession, experiment accession, and run accession in the handoff. Do not treat the whole BioProject as the selected adult sample set.
+
+[Eligible adult metadata and mapping](data/derived/eligible-adults.tsv) · [All sample decisions](data/derived/sample-decisions.tsv) · [Selection summary](data/derived/selection-summary.json)
+
+## Reproduce the extraction and figures
+
+After following setup:
+
+```bash
+python scripts/python/prepare_metadata.py
+python scripts/python/verify_metadata.py
+```
+
+The verifier does not import the preparation code. It reads the workbook using openpyxl and separately reproduces selected IDs, values, membership, archive mappings, feature linkage, all six age/sex cells, completeness, and source/output hashes.
+
+A PASS means those outputs agree with the supplied evidence. It does not independently confirm clinical status, representativeness, donor independence, or the validity of a future analysis.
+
+## Independently check one record
+
+Choose any row of `eligible-adults.tsv`. Find its exact sample ID in S3 and S9, confirm age and recorded sex, then locate its exact alias in the ENA run report. Check the BioSample and run accessions against the original archive. Record which row was checked and the date. Sample aliases, BioSample IDs and run accessions are distinct identifiers.
+
+## Preserve limits before handoff
+
+The checked tables contain a unique sample ID but no separately verified participant identifier. The paper describes individuals; that description plus unique sample IDs is not an independent repeated-donor audit. Confirm the study's observation unit before inferential analysis.
+
+The available processed genus table supports a future compositional analysis route, with the original processing assumptions documented. Raw reads would need acquisition and QC, and microbial feature processing or statistical tests are outside this exercise.
+
+## AI challenge prompt
+
+> Challenge this selection using the brief, candidate comparison, exact source metadata and coverage tables. Identify a claim that would exceed the evidence. Check whether the age/sex coverage supports the intended comparison and what donor, clinical or covariate checks remain. Do not replace a verified source fact with an unsupported assumption.
+
+**Output:** a verified selection record and explicit limitations. Continue to [Explain the choice](06-explain-the-choice.qmd).

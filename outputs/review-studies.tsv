@@ -1,2 +1,0 @@
-candidate_id	source	title_or_record_name	accession	publication_id	organism	sample_context	data_type	repository_link_or_accession	screening_decision	screening_reason	priority_level	notes
-CAND005	NCBI BioProject	Secondary comparison BioProject	PRJNA322554		Human	Gut or stool microbiome	Microbiome sequencing	PRJNA322554	review	Relevant human gut microbiome BioProject, retained as secondary technical comparison	secondary	Review for comparison use

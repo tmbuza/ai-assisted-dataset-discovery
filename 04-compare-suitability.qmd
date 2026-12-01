@@ -1,0 +1,33 @@
+---
+title: "4. Compare suitability"
+---
+
+## Use essential requirements, then explain tradeoffs
+
+A high convenience score cannot compensate for missing age or unverified biological eligibility. The revised workflow therefore uses an explicit evidence comparison rather than a generic summed ranking.
+
+| Requirement | PRJNA1114722 | PRJNA802976 | PRJNA322554 |
+|---|---|---|---|
+| Adult stool subset relevant to the brief | Investigate screened adults in supplementary metadata | Infant antibiotic objective conflicts with adult brief | Maternal and infant sampling require separation |
+| Age and sex available | Check the actual sample records | Does not remedy population mismatch | Not established for an eligible adult subset in this review |
+| Source health definition | Documented screening process; preserve its limits | No healthy-adult claim supported by project description | Relevant subset health evidence remains unresolved |
+| Metadata-to-microbiome linkage | Verify exact IDs in feature table/archive | Technical availability does not establish adult eligibility | Requires further work |
+| Decision | Use the verified sample subset described in Step 5, with any stated route limitation | Exclude for this adult objective | Review; do not silently include |
+
+PRJNA802976 is described in its original project record as a study of systemic antibiotics in infancy. PRJNA322554 describes early infant microbiomes and maternal diet and mentions maternal sampling. The latter is therefore not excluded merely because “infant” occurs in its title: an eligible maternal subset would need independent evidence.
+
+## Compare practical fit only after eligibility
+
+For candidates that meet the essentials, discuss useful age range, overlap by sex, available covariates, assay consistency, ease of sample mapping, access route, and effort needed. Explain why one candidate is the best fit for this particular learner task; do not claim it is the best dataset in all repositories.
+
+## Limit the conclusion to what the evidence supports
+
+An observational cohort can support exploration of associations. It cannot by itself establish causal effects of age or sex. Population, geography, health screening, selection bias, and other covariates can limit transferability.
+
+## AI assistance
+
+> Compare these candidates against the supplied essential requirements. Use only the evidence table. Mark each requirement as supported, failed, or unresolved. Explain tradeoffs among eligible candidates without summing arbitrary scores, and identify the next evidence needed for unresolved candidates.
+
+**Human check:** challenge any recommendation that overlooks an essential field, confuses sample and run counts, or treats absence of evidence as evidence of absence.
+
+**Output:** a [candidate comparison](templates/candidate-comparison.tsv) with reasons. Continue to [Choose and verify](05-choose-and-verify.qmd).

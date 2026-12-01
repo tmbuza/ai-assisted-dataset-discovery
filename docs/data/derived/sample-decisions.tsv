@@ -1,0 +1,1019 @@
+sample_id	age_years	sex_recorded	decision	reason
+S0187706523	0.0	Male	exclude	Not in authors health-screened Table S2
+S019934761	0.0	Male	exclude	Not in authors health-screened Table S2
+S0187697221	0.0	Male	exclude	Not in authors health-screened Table S2
+S0187691469	1.0	Male	exclude	Age below 18
+S0187672827	1.0	Female	exclude	Not in authors health-screened Table S2
+S0187688444	1.0	Male	exclude	Not in authors health-screened Table S2
+S0187714589	1.0	Male	exclude	Not in authors health-screened Table S2
+S0187713756	1.0	Male	exclude	Not in authors health-screened Table S2
+S0187707006	1.0	Female	exclude	Not in authors health-screened Table S2
+S0187708611	2.0	Female	exclude	Age below 18
+S0187707481	2.0	Male	exclude	Age below 18
+S0187673782	2.0	Male	exclude	Not in authors health-screened Table S2
+S0187694369	2.0	Female	exclude	Not in authors health-screened Table S2
+S0187692644	2.0	Male	exclude	Not in authors health-screened Table S2
+YD00805	3.0	Male	exclude	Age below 18
+S0187705002	3.0	Female	exclude	Age below 18
+S0187687950	3.0	Male	exclude	Age below 18
+S0187706878	3.0	Female	exclude	Age below 18
+S0187707076	3.0	Female	exclude	Age below 18
+S0187695687	3.0	Female	exclude	Age below 18
+S0187710849	3.0	Male	exclude	Age below 18
+S0187699732	3.0	Female	exclude	Age below 18
+S0187672774	3.0	Female	exclude	Age below 18
+S0187718165	3.0	Female	exclude	Age below 18
+S0187672921	3.0	Male	exclude	Not in authors health-screened Table S2
+S0187702513	3.0	Female	exclude	Not in authors health-screened Table S2
+S0187672808	3.0	Female	exclude	Not in authors health-screened Table S2
+S0187696520	4.0	Male	exclude	Age below 18
+S0187685818	4.0	Female	exclude	Age below 18
+S0187699526	4.0	Male	exclude	Age below 18
+S0187696367	4.0	Male	exclude	Age below 18
+S0187699559	4.0	Female	exclude	Age below 18
+S0187692253	4.0	Male	exclude	Age below 18
+S0187713333	4.0	Female	exclude	Age below 18
+S0187693673	4.0	Female	exclude	Age below 18
+S0187706545	4.0	Female	exclude	Age below 18
+S0187703029	4.0	Male	exclude	Age below 18
+S0187687299	4.0	Male	exclude	Age below 18
+S01669030	4.0	Female	exclude	Age below 18
+S0187711423	4.0	Male	exclude	Not in authors health-screened Table S2
+S0187718224	4.0	Male	exclude	Age below 18
+S0187674968	4.0	Male	exclude	Age below 18
+S0187711383	4.0	Male	exclude	Age below 18
+S0187712978	4.0	Male	exclude	Not in authors health-screened Table S2
+S0187715973	4.0	Male	exclude	Not in authors health-screened Table S2
+S0187700102	4.0	Male	exclude	Not in authors health-screened Table S2
+S019935108	4.0	Male	exclude	Not in authors health-screened Table S2
+S0187694479	4.0	Female	exclude	Not in authors health-screened Table S2
+S0187672900	4.0	Male	exclude	Not in authors health-screened Table S2
+S187710751	5.0	Female	exclude	Age below 18
+S0187701647	5.0	Female	exclude	Age below 18
+S0187673429	5.0	Male	exclude	Age below 18
+S0187699840	5.0	Male	exclude	Age below 18
+S0187711081	5.0	Male	exclude	Age below 18
+S0187702473	5.0	Male	exclude	Age below 18
+YD10642	5.0	Male	exclude	Age below 18
+YD10644	5.0	Male	exclude	Age below 18
+YD10647	5.0	Male	exclude	Age below 18
+YD10685	5.0	Female	exclude	Age below 18
+YD10703	5.0	Female	exclude	Age below 18
+YD10729	5.0	Male	exclude	Age below 18
+YD10730	5.0	Male	exclude	Age below 18
+S0187696571	5.0	Male	exclude	Age below 18
+S0187696650	5.0	Female	exclude	Age below 18
+S0187710097	5.0	Female	exclude	Age below 18
+S0187696316	5.0	Male	exclude	Age below 18
+S0187720356	5.0	Male	exclude	Age below 18
+S0187711661	5.0	Male	exclude	Age below 18
+S0187720377	5.0	Female	exclude	Age below 18
+S0187697173	5.0	Male	exclude	Age below 18
+S0187717394	5.0	Male	exclude	Age below 18
+S0187692006	5.0	Female	exclude	Age below 18
+S0187699749	5.0	Male	exclude	Age below 18
+S0187699725	5.0	Female	exclude	Age below 18
+S0187711523	5.0	Male	exclude	Age below 18
+S0187672172	5.0	Male	exclude	Not in authors health-screened Table S2
+S0187718721	5.0	Male	exclude	Not in authors health-screened Table S2
+S0187695569	5.0	Male	exclude	Not in authors health-screened Table S2
+S0187707390	5.0	Male	exclude	Not in authors health-screened Table S2
+S0187674148	5.0	Female	exclude	Not in authors health-screened Table S2
+S0187716978	5.0	Male	exclude	Not in authors health-screened Table S2
+S0187687766	6.0	Female	exclude	Not in authors health-screened Table S2
+S0187704006	6.0	Female	exclude	Not in authors health-screened Table S2
+S0187696355	6.0	Male	exclude	Not in authors health-screened Table S2
+S0187713448	6.0	Female	exclude	Age below 18
+S0187673860	6.0	Female	exclude	Age below 18
+S0187701342	6.0	Male	exclude	Age below 18
+S0187701343	6.0	Male	exclude	Age below 18
+S0187672049	6.0	Female	exclude	Age below 18
+S0187707037	6.0	Female	exclude	Age below 18
+S0187714984	6.0	Female	exclude	Age below 18
+S0187714686	6.0	Male	exclude	Age below 18
+S0187711442	6.0	Female	exclude	Age below 18
+S0187707075	6.0	Male	exclude	Age below 18
+S0187715992	6.0	Male	exclude	Age below 18
+S0187699698	6.0	Male	exclude	Age below 18
+S0187699377	6.0	Male	exclude	Age below 18
+S0187687784	6.0	Female	exclude	Age below 18
+S0187711564	6.0	Male	exclude	Age below 18
+S0187706969	6.0	Male	exclude	Age below 18
+YD10638	6.0	Male	exclude	Age below 18
+YD10643	6.0	Male	exclude	Age below 18
+S0187715933	6.0	Male	exclude	Age below 18
+S0187698295	6.0	Female	exclude	Age below 18
+S0187711666	6.0	Female	exclude	Age below 18
+S0187701045	6.0	Male	exclude	Age below 18
+S0187699387	6.0	Male	exclude	Age below 18
+S0187711648	6.0	Female	exclude	Age below 18
+S0187697158	6.0	Female	exclude	Age below 18
+S0187710583	6.0	Female	exclude	Age below 18
+S0187701372	6.0	Male	exclude	Age below 18
+S0187674952	6.0	Male	exclude	Age below 18
+S0187694077	6.0	Male	exclude	Age below 18
+S0187707113	6.0	Female	exclude	Age below 18
+S0187701395	6.0	Female	exclude	Age below 18
+S0187699398	6.0	Male	exclude	Age below 18
+S0187695830	6.0	Female	exclude	Age below 18
+S0187706941	6.0	Male	exclude	Age below 18
+S0187707398	6.0	Male	exclude	Age below 18
+S0187696799	6.0	Male	exclude	Age below 18
+S0187720747	6.0	Female	exclude	Age below 18
+S0187699385	6.0	Male	exclude	Age below 18
+S0187697637	6.0	Male	exclude	Age below 18
+S0187696106	6.0	Female	exclude	Age below 18
+S0187673054	6.0	Male	exclude	Age below 18
+S0187706687	6.0	Male	exclude	Age below 18
+S0187720034	6.0	Male	exclude	Age below 18
+S0187696378	6.0	Male	exclude	Age below 18
+S0187697296	6.0	Female	exclude	Age below 18
+S0187720588	6.0	Female	exclude	Not in authors health-screened Table S2
+S0187703558	6.0	Female	exclude	Not in authors health-screened Table S2
+S0187673059	6.0	Male	exclude	Not in authors health-screened Table S2
+S0187703732	6.0	Male	exclude	Not in authors health-screened Table S2
+S0187703826	6.0	Female	exclude	Not in authors health-screened Table S2
+S0187711212	6.0	Female	exclude	Not in authors health-screened Table S2
+S0187692300	7.0	Male	exclude	Not in authors health-screened Table S2
+S0187699619	7.0	Female	exclude	Age below 18
+S0187699396	7.0	Male	exclude	Age below 18
+YD00727	7.0	Male	exclude	Age below 18
+S0187716007	7.0	Male	exclude	Age below 18
+S0187695780	7.0	Male	exclude	Age below 18
+S0187672250	7.0	Female	exclude	Age below 18
+SRGA36611	7.0	Male	exclude	Age below 18
+S0187706928	7.0	Female	exclude	Age below 18
+S0187700204	7.0	Male	exclude	Age below 18
+S0187689028	7.0	Female	exclude	Age below 18
+S0187699882	7.0	Male	exclude	Age below 18
+S0187693522	7.0	Male	exclude	Age below 18
+S0187701545	7.0	Male	exclude	Age below 18
+S0187693799	7.0	Male	exclude	Age below 18
+S0187697457	7.0	Female	exclude	Age below 18
+S0187696451	7.0	Female	exclude	Age below 18
+S0187697271	7.0	Male	exclude	Age below 18
+S0187718223	7.0	Female	exclude	Age below 18
+S0187710563	7.0	Female	exclude	Age below 18
+S0187701197	7.0	Female	exclude	Age below 18
+S0187707156	7.0	Male	exclude	Age below 18
+S0187719045	7.0	Male	exclude	Age below 18
+YD10540	7.0	Male	exclude	Age below 18
+YD10547	7.0	Male	exclude	Age below 18
+YD10548	7.0	Male	exclude	Age below 18
+YD10549	7.0	Male	exclude	Age below 18
+YD10552	7.0	Male	exclude	Age below 18
+YD10566	7.0	Male	exclude	Age below 18
+YD10719	7.0	Male	exclude	Age below 18
+S0187674242	7.0	Female	exclude	Age below 18
+S0187701445	7.0	Male	exclude	Age below 18
+S0187687923	7.0	Female	exclude	Age below 18
+S0187696305	7.0	Female	exclude	Age below 18
+S0187707158	7.0	Male	exclude	Age below 18
+S0187696480	7.0	Male	exclude	Age below 18
+S0187695833	7.0	Male	exclude	Age below 18
+S0187696682	7.0	Male	exclude	Age below 18
+S0187695820	7.0	Male	exclude	Age below 18
+S0187707976	7.0	Male	exclude	Age below 18
+S0187705444	7.0	Male	exclude	Age below 18
+S0187695185	7.0	Female	exclude	Age below 18
+S0187699002	7.0	Male	exclude	Age below 18
+S0187695749	7.0	Male	exclude	Age below 18
+S0187695677	7.0	Female	exclude	Age below 18
+S0187672140	7.0	Male	exclude	Age below 18
+S0187717601	7.0	Male	exclude	Not in authors health-screened Table S2
+S0187692180	7.0	Male	exclude	Not in authors health-screened Table S2
+S0187685808	7.0	Male	exclude	Not in authors health-screened Table S2
+S0187694963	8.0	Male	exclude	Not in authors health-screened Table S2
+S0187701024	8.0	Male	exclude	Not in authors health-screened Table S2
+S0187707960	8.0	Female	exclude	Not in authors health-screened Table S2
+S0187717497	8.0	Male	exclude	Not in authors health-screened Table S2
+S0187673012	8.0	Male	exclude	Not in authors health-screened Table S2
+S0187713009	8.0	Female	exclude	Age below 18
+S0187699673	8.0	Female	exclude	Age below 18
+S0187720170	8.0	Male	exclude	Age below 18
+S0187674370	8.0	Male	exclude	Age below 18
+S0187718814	8.0	Male	exclude	Age below 18
+S0187710966	8.0	Female	exclude	Age below 18
+S0187696530	8.0	Male	exclude	Age below 18
+S0187711399	8.0	Female	exclude	Age below 18
+S0187710997	8.0	Male	exclude	Age below 18
+S0187706720	8.0	Male	exclude	Age below 18
+S0187696095	8.0	Female	exclude	Age below 18
+S0187674402	8.0	Male	exclude	Age below 18
+YD10531	8.0	Male	exclude	Age below 18
+YD10532	8.0	Male	exclude	Age below 18
+YD10535	8.0	Male	exclude	Age below 18
+YD10555	8.0	Male	exclude	Age below 18
+YD10603	8.0	Female	exclude	Age below 18
+YD10646	8.0	Male	exclude	Age below 18
+S0187718717	8.0		review	Missing age or sex in health-screened Table S2
+S0187695676	8.0	Female	exclude	Age below 18
+S0187686962	8.0	Male	exclude	Not in authors health-screened Table S2
+S0187707793	8.0	Male	exclude	Age below 18
+S0187699449	8.0	Male	exclude	Age below 18
+S0187701215	8.0	Male	exclude	Age below 18
+S0187695714	8.0	Male	exclude	Age below 18
+S0187710582	8.0	Male	exclude	Age below 18
+S0187674264	8.0	Male	exclude	Age below 18
+S0187711403	8.0	Male	exclude	Age below 18
+S0187701484	8.0	Female	exclude	Age below 18
+S0187695941	8.0	Male	exclude	Age below 18
+S0187687312	8.0	Male	exclude	Not in authors health-screened Table S2
+S0187715853	9.0	Female	exclude	Not in authors health-screened Table S2
+S0187674247	9.0	Female	exclude	Not in authors health-screened Table S2
+S0187717706	9.0	Male	exclude	Age below 18
+S0187701607	9.0	Female	exclude	Age below 18
+S0187713008	9.0	Male	exclude	Age below 18
+S0187673890	9.0	Female	exclude	Age below 18
+S0187707131	9.0	Female	exclude	Age below 18
+S0187672690	9.0	Male	exclude	Age below 18
+S0187672292	9.0	Male	exclude	Age below 18
+S0187701439	9.0	Female	exclude	Age below 18
+S0187697056	9.0	Male	exclude	Age below 18
+S0187697730	9.0	Male	exclude	Age below 18
+S0187706541	9.0	Male	exclude	Not in authors health-screened Table S2
+S0187715069	9.0	Female	exclude	Age below 18
+YD10539	9.0	Male	exclude	Age below 18
+YD10569	9.0	Male	exclude	Age below 18
+S0187706952	9.0	Female	exclude	Age below 18
+S0187715000	9.0	Female	exclude	Age below 18
+S019935089	9.0	Male	exclude	Age below 18
+S0187695818	9.0	Female	exclude	Age below 18
+S0187697615	9.0	Female	exclude	Age below 18
+S0187696135	9.0	Female	exclude	Age below 18
+S01669042	9.0	Female	exclude	Age below 18
+S0187696733	9.0	Male	exclude	Age below 18
+S0187687912	9.0	Male	exclude	Not in authors health-screened Table S2
+S0187693959	10.0	Male	exclude	Not in authors health-screened Table S2
+S0187706682	10.0	Male	exclude	Not in authors health-screened Table S2
+S0187697188	10.0	Male	exclude	Not in authors health-screened Table S2
+S0187696432	10.0	Male	exclude	Age below 18
+S0187710657	10.0	Male	exclude	Age below 18
+S0187705115	10.0	Female	exclude	Age below 18
+S0187717074	10.0	Male	exclude	Age below 18
+S0187697082	10.0	Female	exclude	Age below 18
+S0187713474	10.0	Female	exclude	Age below 18
+S0187701446	10.0	Female	exclude	Age below 18
+S0187695862	10.0	Female	exclude	Age below 18
+S0187714746	10.0	Male	exclude	Age below 18
+S0187719982	10.0	Male	exclude	Age below 18
+S0187705977	10.0	Male	exclude	Not in authors health-screened Table S2
+S0187714423	10.0	Male	exclude	Age below 18
+S0187707185	10.0	Male	exclude	Age below 18
+S0187706709	10.0	Male	exclude	Age below 18
+S0187713316	10.0	Female	exclude	Age below 18
+S0187714824	10.0	Female	exclude	Age below 18
+S0187672710	10.0	Male	exclude	Age below 18
+S0187701705	10.0	Female	exclude	Age below 18
+S0187698044	10.0	Male	exclude	Age below 18
+S0187714935	10.0	Female	exclude	Age below 18
+S0187697369	10.0	Female	exclude	Age below 18
+S0187695744	10.0	Male	exclude	Age below 18
+S0187713199	10.0	Male	exclude	Age below 18
+S0187695839	10.0	Male	exclude	Age below 18
+S0187696783	10.0	Male	exclude	Age below 18
+S0187707490	10.0	Female	exclude	Age below 18
+S0187696337	10.0	Male	exclude	Age below 18
+S0187697522	10.0	Female	exclude	Age below 18
+S0187696656	10.0	Male	exclude	Age below 18
+S0187706810	10.0	Female	exclude	Age below 18
+S01669044	10.0	Male	exclude	Age below 18
+S0187698168	10.0	Female	exclude	Age below 18
+S0187686838	10.0	Male	exclude	Not in authors health-screened Table S2
+S0187697384	11.0	Male	exclude	Age below 18
+S0187673085	11.0	Male	exclude	Age below 18
+S0187713388	11.0	Male	exclude	Age below 18
+S0187693936	11.0	Male	exclude	Age below 18
+S0187712866	11.0	Female	exclude	Age below 18
+S0187693719	11.0	Female	exclude	Age below 18
+S0187692659	11.0	Female	exclude	Age below 18
+S0187700198	11.0	Female	exclude	Age below 18
+S0187713690	11.0	Female	exclude	Age below 18
+S0187714826	11.0	Male	exclude	Age below 18
+S0187712943	11.0	Male	exclude	Age below 18
+S0187673779	11.0	Female	exclude	Age below 18
+S0187719698	11.0	Female	exclude	Age below 18
+S0187715011	11.0	Male	exclude	Age below 18
+S0187698517	11.0	Male	exclude	Age below 18
+YD10570	11.0	Female	exclude	Age below 18
+S0187695872	11.0	Female	exclude	Age below 18
+S0187707055	11.0	Female	exclude	Age below 18
+S0187707146	11.0	Male	exclude	Age below 18
+S0187713467	11.0	Female	exclude	Age below 18
+S0187701107	11.0	Male	exclude	Age below 18
+S0187700212	11.0	Female	exclude	Age below 18
+S0187696121	11.0	Female	exclude	Age below 18
+S0187707084	11.0	Male	exclude	Age below 18
+S0187706930	11.0	Male	exclude	Age below 18
+S0187696137	11.0	Male	exclude	Age below 18
+S0187708275	11.0	Female	exclude	Age below 18
+S0187701983	11.0	Male	exclude	Age below 18
+S0187704027	11.0	Male	exclude	Not in authors health-screened Table S2
+S0187703207	11.0	Male	exclude	Not in authors health-screened Table S2
+S0187711187	12.0	Male	exclude	Age below 18
+S0187718698	12.0	Male	exclude	Age below 18
+S0187706089	12.0	Female	exclude	Age below 18
+S0187718150	12.0	Male	exclude	Age below 18
+S0187717407	12.0	Female	exclude	Age below 18
+YD10653	12.0	Male	exclude	Age below 18
+S0187713175	12.0	Female	exclude	Age below 18
+S0187687729	12.0	Male	exclude	Age below 18
+S0187697210	12.0	Female	exclude	Age below 18
+S0187711242	12.0	Female	exclude	Age below 18
+S0187695737	12.0	Female	exclude	Age below 18
+S0187710450	12.0	Female	exclude	Age below 18
+S0187707024	12.0	Male	exclude	Age below 18
+S0187695363	12.0	Male	exclude	Age below 18
+S0187699596	12.0	Female	exclude	Not in authors health-screened Table S2
+S0187706722	12.0	Male	exclude	Not in authors health-screened Table S2
+S0187713689	12.0	Male	exclude	Not in authors health-screened Table S2
+S0187702895	12.0	Female	exclude	Not in authors health-screened Table S2
+S0187709844	13.0	Male	exclude	Not in authors health-screened Table S2
+S0187702814	13.0	Male	exclude	Not in authors health-screened Table S2
+S0187674161	13.0	Male	exclude	Age below 18
+S0187702593	13.0	Male	exclude	Age below 18
+S0187699922	13.0	Female	exclude	Age below 18
+S0187713399	13.0	Female	exclude	Age below 18
+S0187673789	13.0	Female	exclude	Age below 18
+S0187713006	13.0	Female	exclude	Age below 18
+YD10583	13.0	Male	exclude	Age below 18
+S019935286	13.0	Male	exclude	Age below 18
+S0187711167	13.0	Male	exclude	Age below 18
+S0187705540	13.0	Male	exclude	Age below 18
+S0187711710	13.0	Male	exclude	Age below 18
+S0187711847	13.0	Female	exclude	Age below 18
+YD00648	13.0	Female	exclude	Age below 18
+S0187701550	13.0	Female	exclude	Age below 18
+S0187711764	13.0	Male	exclude	Age below 18
+S0187674488	13.0	Female	exclude	Age below 18
+S0187685686	13.0	Male	exclude	Age below 18
+S0187703040	13.0	Male	exclude	Age below 18
+S0187699822	13.0	Male	exclude	Age below 18
+S0187702640	13.0	Male	exclude	Age below 18
+S0187689337	13.0	Male	exclude	Age below 18
+S0187706673	13.0	Male	exclude	Not in authors health-screened Table S2
+S0187699309	14.0	Male	exclude	Age below 18
+S0187701483	14.0	Male	exclude	Age below 18
+S0187699707	14.0	Male	exclude	Age below 18
+S0187696049	14.0	Male	exclude	Age below 18
+S0187689142	14.0	Female	exclude	Age below 18
+S019934698	14.0	Female	exclude	Age below 18
+S0187699654	14.0	Female	exclude	Age below 18
+S0187716846	14.0	Male	exclude	Age below 18
+S0187695093	14.0	Female	exclude	Age below 18
+S0187693426	14.0	Female	exclude	Age below 18
+S019935270	14.0	Male	exclude	Age below 18
+S0187700571	14.0	Male	exclude	Not in authors health-screened Table S2
+S0187704830	14.0	Male	exclude	Not in authors health-screened Table S2
+S0187719347	14.0	Male	exclude	Not in authors health-screened Table S2
+S0187699719	14.0	Male	exclude	Not in authors health-screened Table S2
+S0187674961	15.0	Male	exclude	Not in authors health-screened Table S2
+S0187699358	15.0	Male	exclude	Age below 18
+S0187694605	15.0	Male	exclude	Age below 18
+S0187713748	15.0		review	Missing age or sex in health-screened Table S2
+S0187694160	15.0	Female	exclude	Age below 18
+S0187705777	15.0	Female	exclude	Age below 18
+S0187692466	15.0	Female	exclude	Age below 18
+S0187711156	15.0	Female	exclude	Age below 18
+S0187703351	15.0	Male	exclude	Age below 18
+S0187715250	15.0	Male	exclude	Age below 18
+S0187692502	15.0	Male	exclude	Age below 18
+S019935071	15.0	Male	exclude	Age below 18
+S0187702181	15.0	Female	exclude	Age below 18
+S0187703206	15.0	Female	exclude	Age below 18
+S0187720162	16.0	Male	exclude	Age below 18
+S019934935	16.0	Male	exclude	Age below 18
+S019935186	16.0	Male	exclude	Age below 18
+YD10530	16.0	Male	exclude	Age below 18
+YD10561	16.0	Male	exclude	Age below 18
+YD10618	16.0	Female	exclude	Age below 18
+S0187689301	16.0	Male	exclude	Age below 18
+S0187687862	16.0	Male	exclude	Age below 18
+S0187718881	16.0	Male	exclude	Age below 18
+S0187701879	16.0	Male	exclude	Age below 18
+S0187704779	16.0	Male	exclude	Age below 18
+S0187704915	16.0	Male	exclude	Age below 18
+S0187704763	16.0	Male	exclude	Age below 18
+S0187698324	16.0		review	Missing age or sex in health-screened Table S2
+S0187698087	16.0	Male	exclude	Age below 18
+S0187702781	16.0	Male	exclude	Not in authors health-screened Table S2
+SRGA34858	16.0	Male	exclude	Not in authors health-screened Table S2
+S0187702357	16.0	Male	exclude	Not in authors health-screened Table S2
+S0187696752	16.0	Female	exclude	Not in authors health-screened Table S2
+S0187702428	16.0	Male	exclude	Not in authors health-screened Table S2
+S0187701828	16.0	Male	exclude	Not in authors health-screened Table S2
+S0187702211	16.0	Male	exclude	Not in authors health-screened Table S2
+S0187697861	16.0	Male	exclude	Not in authors health-screened Table S2
+S0187719663	17.0	Male	exclude	Not in authors health-screened Table S2
+S0187698671	17.0	Male	exclude	Not in authors health-screened Table S2
+S0187698222	17.0	Male	exclude	Age below 18
+S0187689307	17.0	Male	exclude	Age below 18
+S0187701023	17.0	Female	exclude	Age below 18
+S0187706770	17.0	Male	exclude	Age below 18
+S0187711235	17.0	Male	exclude	Age below 18
+S0187701551	17.0	Female	exclude	Age below 18
+S0187713458	17.0	Male	exclude	Age below 18
+S019935041	17.0	Female	exclude	Age below 18
+S0187701870	17.0	Male	exclude	Age below 18
+S0187699674	17.0	Male	exclude	Not in authors health-screened Table S2
+S0187698925	17.0	Female	exclude	Not in authors health-screened Table S2
+S0187718131	17.0	Male	exclude	Not in authors health-screened Table S2
+S0187696646	17.0	Male	exclude	Not in authors health-screened Table S2
+S0187699213	17.0	Male	exclude	Not in authors health-screened Table S2
+S0187671915	18.0	Male	exclude	Not in authors health-screened Table S2
+S0187691786	18.0	Female	exclude	Not in authors health-screened Table S2
+S0187689015	18.0	Female	exclude	Not in authors health-screened Table S2
+S0187715450	18.0	Male	exclude	Not in authors health-screened Table S2
+S0187702447	18.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187674085	18.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187672748	18.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187688513	18.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+YD10536	18.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+YD10736	18.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187715564	18.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187711428	18.0	Female	exclude	Not in authors health-screened Table S2
+S0187698494	18.0	Female	exclude	Not in authors health-screened Table S2
+S0187699793	18.0	Male	exclude	Not in authors health-screened Table S2
+S0187718226	18.0	Male	exclude	Not in authors health-screened Table S2
+S0187715046	19.0	Male	exclude	Not in authors health-screened Table S2
+S0187703936	19.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187674695	19.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187669136	19.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S019934950	19.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187695235	19.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187704607	19.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187674772	19.0	Male	exclude	Not in authors health-screened Table S2
+S0187706216	20.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+YD00662	20.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187688331	20.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S019934876	20.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187716890	20.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187711738	20.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187699751	20.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187701697	20.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187710428	20.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187710475	20.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187707879	20.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187702776	20.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187702436	20.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187672883	21.0	Female	exclude	Not in authors health-screened Table S2
+S0187691439	21.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187673646	21.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187701507	21.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187697329	21.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187710678	21.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187717137	21.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187701177	21.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187694446	22.0	Male	exclude	Not in authors health-screened Table S2
+S0187710131	22.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187700015	22.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187671916	22.0	Male	exclude	Not in authors health-screened Table S2
+S0187687467	22.0	Male	exclude	Not in authors health-screened Table S2
+YD00673	22.0	Female	exclude	Not in authors health-screened Table S2
+S0187713517	23.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187686263	23.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187694201	23.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187688240	23.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+SRGA36934	24.0	Male	exclude	Not in authors health-screened Table S2
+S0187699657	24.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S019935135	24.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187693885	24.0	Male	exclude	Not in authors health-screened Table S2
+S0187703702	25.0	Male	exclude	Not in authors health-screened Table S2
+S0187701663	25.0	Male	exclude	Not in authors health-screened Table S2
+S0187714597	25.0	Female	exclude	Not in authors health-screened Table S2
+S0187706902	26.0	Female	exclude	Not in authors health-screened Table S2
+S0187705890	26.0	Male	exclude	Not in authors health-screened Table S2
+S0187693034	26.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+RGA14295	26.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187685243	26.0	Female	exclude	Not in authors health-screened Table S2
+S0187704305	27.0	Male	exclude	Not in authors health-screened Table S2
+S0187693190	27.0	Female	exclude	Not in authors health-screened Table S2
+S0187674039	27.0	Male	exclude	Not in authors health-screened Table S2
+S0187691671	27.0	Male	exclude	Not in authors health-screened Table S2
+YD00603	28.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187672092	28.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187699941	28.0	Male	exclude	Not in authors health-screened Table S2
+SRGA36612	28.0	Male	exclude	Not in authors health-screened Table S2
+S0187698916	28.0	Female	exclude	Not in authors health-screened Table S2
+S0187715084	28.0	Male	exclude	Not in authors health-screened Table S2
+S0187702522	28.0	Female	exclude	Not in authors health-screened Table S2
+S0187701137	29.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187695555	29.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187673882	29.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187673039	29.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187673407	29.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187698697	29.0	Female	exclude	Not in authors health-screened Table S2
+SRGA36498	29.0	Male	exclude	Not in authors health-screened Table S2
+S0187705828	30.0	Female	exclude	Not in authors health-screened Table S2
+YD00686	30.0	Male	exclude	Not in authors health-screened Table S2
+YD00807	30.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+SRGA14260	30.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187689029	30.0	Female	exclude	Not in authors health-screened Table S2
+SH2154G012A	30.0	Male	exclude	Not in authors health-screened Table S2
+S0187685756	30.0	Male	exclude	Not in authors health-screened Table S2
+S0187673100	30.0	Male	exclude	Not in authors health-screened Table S2
+S0187694997	31.0	Female	exclude	Not in authors health-screened Table S2
+S0187713420	31.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187712940	31.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187685576	31.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187698727	31.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187674893	31.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+SRGA35094	31.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187685979	31.0	Female	exclude	Not in authors health-screened Table S2
+S0187692573	31.0	Male	exclude	Not in authors health-screened Table S2
+S0187688833	32.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+YD00604	32.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187702570	32.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187673369	32.0	Male	exclude	Not in authors health-screened Table S2
+S0187696238	32.0	Male	exclude	Not in authors health-screened Table S2
+SRGA35170	32.0	Male	exclude	Not in authors health-screened Table S2
+S0187692246	33.0	Male	exclude	Not in authors health-screened Table S2
+S0187692633	33.0	Female	exclude	Not in authors health-screened Table S2
+RGA14444	33.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187692277	33.0	Male	exclude	Not in authors health-screened Table S2
+S0187699980	33.0	Female	exclude	Not in authors health-screened Table S2
+S0187700151	34.0	Male	exclude	Not in authors health-screened Table S2
+S0187714668	34.0	Male	exclude	Not in authors health-screened Table S2
+S0187700090	34.0	Male	exclude	Not in authors health-screened Table S2
+RGA14542	34.0	Male	exclude	Not in authors health-screened Table S2
+S0187687368	34.0	Male	exclude	Not in authors health-screened Table S2
+SRGA35165	34.0	Male	exclude	Not in authors health-screened Table S2
+S0187703056	35.0	Male	exclude	Not in authors health-screened Table S2
+S0187673265	35.0	Male	exclude	Not in authors health-screened Table S2
+S0187688309	35.0	Male	exclude	Not in authors health-screened Table S2
+S0187704079	35.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+SRGA36609	35.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187686520	35.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S019935157	35.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+YD00652	35.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+SRGA126205	35.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187691983	35.0	Female	exclude	Not in authors health-screened Table S2
+S0187702661	35.0	Male	exclude	Not in authors health-screened Table S2
+S0187697126	36.0	Male	exclude	Not in authors health-screened Table S2
+S0187673402	36.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187674004	36.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187703060	36.0	Female	exclude	Not in authors health-screened Table S2
+YD00655	36.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187686622	36.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187706748	36.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+SRGA36844	36.0	Male	exclude	Not in authors health-screened Table S2
+S0187673950	36.0	Female	exclude	Not in authors health-screened Table S2
+S0187703557	36.0	Female	exclude	Not in authors health-screened Table S2
+SRGA35163	36.0	Male	exclude	Not in authors health-screened Table S2
+SRGA36774	36.0	Male	exclude	Not in authors health-screened Table S2
+S0187715195	37.0	Male	exclude	Not in authors health-screened Table S2
+S0187718740	37.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187686697	37.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+YD00797	37.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+SRGA36599	37.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187713257	37.0	Male	exclude	Not in authors health-screened Table S2
+RGA14549	37.0	Male	exclude	Not in authors health-screened Table S2
+S0187685366	37.0	Female	exclude	Not in authors health-screened Table S2
+S0187718758	37.0	Female	exclude	Not in authors health-screened Table S2
+S0187702843	37.0	Female	exclude	Not in authors health-screened Table S2
+S0187702435	37.0	Female	exclude	Not in authors health-screened Table S2
+S0187703769	37.0	Male	exclude	Not in authors health-screened Table S2
+S019934814	38.0	Male	exclude	Not in authors health-screened Table S2
+S0187704136	38.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187703065	38.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187692270	39.0	Male	exclude	Not in authors health-screened Table S2
+S0187692949	39.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187688044	39.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+YD00732	39.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187693123	39.0	Male	exclude	Not in authors health-screened Table S2
+S0187701539	39.0	Male	exclude	Not in authors health-screened Table S2
+S0187702291	39.0	Male	exclude	Not in authors health-screened Table S2
+S0187716280	39.0	Female	exclude	Not in authors health-screened Table S2
+S01670893	39.0	Female	exclude	Not in authors health-screened Table S2
+S0187708279	39.0	Male	exclude	Not in authors health-screened Table S2
+S0187699672	39.0	Male	exclude	Not in authors health-screened Table S2
+S0187686915	39.0	Male	exclude	Not in authors health-screened Table S2
+S01667967	40.0	Male	exclude	Not in authors health-screened Table S2
+S0187691646	40.0	Male	exclude	Not in authors health-screened Table S2
+S0187701230	40.0	Female	exclude	Not in authors health-screened Table S2
+S0187694450	40.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187699352	40.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187718861	40.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187700625	40.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187692859	40.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187711200	40.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187702220	40.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187693445	40.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187692401	40.0	Male	exclude	Not in authors health-screened Table S2
+S0187705671	41.0	Male	exclude	Not in authors health-screened Table S2
+S0187704042	41.0	Male	exclude	Not in authors health-screened Table S2
+S0187718111	41.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187686270	41.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187685751	41.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187674139	41.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187700069	41.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187697226	41.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187687842	41.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187675011	41.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+SRGA36564	41.0	Male	exclude	Not in authors health-screened Table S2
+S0187705951	41.0	Female	exclude	Not in authors health-screened Table S2
+S0187698815	41.0	Male	exclude	Not in authors health-screened Table S2
+S0187697090	41.0	Female	exclude	Not in authors health-screened Table S2
+S0187703271	41.0	Male	exclude	Not in authors health-screened Table S2
+S0187674767	41.0	Male	exclude	Not in authors health-screened Table S2
+S0187692506	42.0	Male	exclude	Not in authors health-screened Table S2
+S1671893	42.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+YD00795	42.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+YD00656	42.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187711776	42.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187694543	42.0	Female	exclude	Not in authors health-screened Table S2
+S0187699105	42.0	Male	exclude	Not in authors health-screened Table S2
+S0187697135	42.0	Female	exclude	Not in authors health-screened Table S2
+S0187705634	43.0	Male	exclude	Not in authors health-screened Table S2
+S0187685268	43.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187713965	43.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187674180	43.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187673420	44.0	Male	exclude	Not in authors health-screened Table S2
+S0187700500	44.0	Female	exclude	Not in authors health-screened Table S2
+S0187693124	44.0	Male	exclude	Not in authors health-screened Table S2
+S0187704197	44.0	Female	exclude	Not in authors health-screened Table S2
+S0187709708	44.0	Male	exclude	Not in authors health-screened Table S2
+S0187687970	44.0	Female	exclude	Not in authors health-screened Table S2
+S0187703133	44.0	Female	exclude	Not in authors health-screened Table S2
+S0187703283	44.0	Male	exclude	Not in authors health-screened Table S2
+S0187698716	44.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187702985	44.0	Female	exclude	Not in authors health-screened Table S2
+S0187694359	44.0	Female	exclude	Not in authors health-screened Table S2
+S0187674665	44.0	Female	exclude	Not in authors health-screened Table S2
+S0187694177	45.0	Female	exclude	Not in authors health-screened Table S2
+S0187686412	45.0	Female	exclude	Not in authors health-screened Table S2
+S0187698846	45.0	Male	exclude	Not in authors health-screened Table S2
+S0187673675	45.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187693745	45.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187688623	45.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187700630	45.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187702910	45.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187710998	45.0	Female	exclude	Not in authors health-screened Table S2
+S0187703268	45.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187700068	45.0	Female	exclude	Not in authors health-screened Table S2
+S0187671947	45.0	Male	exclude	Not in authors health-screened Table S2
+S0187674055	45.0	Male	exclude	Not in authors health-screened Table S2
+S0187673130	45.0	Female	exclude	Not in authors health-screened Table S2
+S0187720290	45.0	Male	exclude	Not in authors health-screened Table S2
+S0187704588	45.0	Female	exclude	Not in authors health-screened Table S2
+S0187704625	45.0	Female	exclude	Not in authors health-screened Table S2
+S0187698985	45.0	Male	exclude	Not in authors health-screened Table S2
+S0187703616	45.0	Male	exclude	Not in authors health-screened Table S2
+YD00718	46.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187691960	46.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187697587	46.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187693038	46.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187704498	46.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187692273	46.0	Male	exclude	Not in authors health-screened Table S2
+SRGA34639	46.0	Female	exclude	Not in authors health-screened Table S2
+S0187697909	46.0	Female	exclude	Not in authors health-screened Table S2
+S0187698692	46.0	Male	exclude	Not in authors health-screened Table S2
+S0187703603	46.0	Female	exclude	Not in authors health-screened Table S2
+S0187674255	47.0	Female	exclude	Not in authors health-screened Table S2
+S0187687051	47.0	Female	exclude	Not in authors health-screened Table S2
+S0187688252	47.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+SRGA36669	47.0	Female	exclude	Not in authors health-screened Table S2
+S0187703695	47.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+YD00659	47.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187711072	47.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187716009	47.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187710614	47.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+YD00763	47.0	Male	exclude	Not in authors health-screened Table S2
+RGA34892	47.0	Female	exclude	Not in authors health-screened Table S2
+S0187697930	47.0	Female	exclude	Not in authors health-screened Table S2
+S0187703727	48.0	Male	exclude	Not in authors health-screened Table S2
+S0187696252	48.0	Female	exclude	Not in authors health-screened Table S2
+S0187705126	48.0	Female	exclude	Not in authors health-screened Table S2
+S019934936	48.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187673377	48.0	Female	exclude	Not in authors health-screened Table S2
+YD00862	48.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187718419	48.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187698873	48.0	Female	exclude	Not in authors health-screened Table S2
+S0187698614	48.0	Female	exclude	Not in authors health-screened Table S2
+S0187691891	48.0	Female	exclude	Not in authors health-screened Table S2
+S0187703401	48.0	Female	exclude	Not in authors health-screened Table S2
+S0187695210	48.0	Female	exclude	Not in authors health-screened Table S2
+S0187699273	48.0	Female	exclude	Not in authors health-screened Table S2
+S0187704561	48.0	Female	exclude	Not in authors health-screened Table S2
+S0187719050	49.0	Male	exclude	Not in authors health-screened Table S2
+YD00691	49.0	Female	exclude	Not in authors health-screened Table S2
+S1671928	49.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187698214	49.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187698233	49.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187688090	49.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187703959	49.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187705737	49.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187709692	49.0	Female	exclude	Not in authors health-screened Table S2
+S0187693012	49.0	Male	exclude	Not in authors health-screened Table S2
+S0187704507	49.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187707063	49.0	Female	exclude	Not in authors health-screened Table S2
+S0187702663	49.0	Male	exclude	Not in authors health-screened Table S2
+S0187704687	49.0	Female	exclude	Not in authors health-screened Table S2
+S0187698859	49.0	Male	exclude	Not in authors health-screened Table S2
+S0187704724	49.0	Male	exclude	Not in authors health-screened Table S2
+S0187699072	49.0	Female	exclude	Not in authors health-screened Table S2
+S0187691477	50.0	Male	exclude	Not in authors health-screened Table S2
+S0187673328	50.0	Female	exclude	Not in authors health-screened Table S2
+S0187698428	50.0	Male	exclude	Not in authors health-screened Table S2
+S0187686639	50.0	Male	exclude	Not in authors health-screened Table S2
+S0187701816	50.0	Male	exclude	Not in authors health-screened Table S2
+S0187714835	50.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187693689	50.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+RGA34810	50.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187672274	50.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187703572	50.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187710600	50.0	Female	exclude	Not in authors health-screened Table S2
+S0187693329	50.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187704146	50.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187698842	50.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187698766	50.0	Female	exclude	Not in authors health-screened Table S2
+S0187701797	50.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187703418	50.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187694562	50.0	Female	exclude	Not in authors health-screened Table S2
+S0187701764	50.0	Female	exclude	Not in authors health-screened Table S2
+S0187706039	51.0	Male	exclude	Not in authors health-screened Table S2
+S0187706158	51.0	Male	exclude	Not in authors health-screened Table S2
+S0187673861	51.0	Female	exclude	Not in authors health-screened Table S2
+S0187687398	51.0	Male	exclude	Not in authors health-screened Table S2
+S0187715307	51.0	Male	exclude	Not in authors health-screened Table S2
+S0187714001	51.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187702433	51.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187715518	51.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187707549	51.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187703579	51.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187702143	51.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187711029	51.0	Female	exclude	Not in authors health-screened Table S2
+S0187710632	51.0	Male	exclude	Not in authors health-screened Table S2
+S0187699695	52.0	Female	exclude	Not in authors health-screened Table S2
+S0187693958	52.0	Male	exclude	Not in authors health-screened Table S2
+S0187672035	52.0	Female	exclude	Not in authors health-screened Table S2
+S0187703985	52.0	Male	exclude	Not in authors health-screened Table S2
+S0187685597	52.0	Female	exclude	Not in authors health-screened Table S2
+S0187706476	52.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187693103	52.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187714670	52.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187705038	52.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187706554	52.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187702624	52.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187711113	52.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187719345	52.0	Female	exclude	Not in authors health-screened Table S2
+S0187715868	52.0	Female	exclude	Not in authors health-screened Table S2
+S0187704820	52.0	Male	exclude	Not in authors health-screened Table S2
+S0187698665	52.0	Male	exclude	Not in authors health-screened Table S2
+S0187705653	53.0	Female	exclude	Not in authors health-screened Table S2
+S0187685732	53.0	Female	exclude	Not in authors health-screened Table S2
+S0187700801	53.0	Male	exclude	Not in authors health-screened Table S2
+S0187701482	53.0	Female	exclude	Not in authors health-screened Table S2
+S0187701272	53.0	Male	exclude	Not in authors health-screened Table S2
+S0187699152	53.0	Male	exclude	Not in authors health-screened Table S2
+S0187714732	53.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S019934641	53.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187715150	53.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S019935044	53.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187703858	53.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187704675	53.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187699051	53.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187706650	53.0	Female	exclude	Not in authors health-screened Table S2
+S0187715370	53.0	Female	exclude	Not in authors health-screened Table S2
+S0187688961	54.0	Male	exclude	Not in authors health-screened Table S2
+SRGA137993	54.0	Female	exclude	Not in authors health-screened Table S2
+S0187687609	54.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187714529	54.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187715152	54.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S01669032	54.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187696985	54.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187702791	54.0	Male	exclude	Not in authors health-screened Table S2
+YD00592	55.0	Male	exclude	Not in authors health-screened Table S2
+S0187705940	55.0	Male	exclude	Not in authors health-screened Table S2
+S0187708254	55.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187693536	55.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187688030	55.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187702883	55.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187714933	55.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187715140	55.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187707775	55.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187699161	55.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187693323	55.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187698179	55.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187674533	55.0	Female	exclude	Not in authors health-screened Table S2
+S0187688922	56.0	Female	exclude	Not in authors health-screened Table S2
+S0187715173	56.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187714808	56.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187698362	56.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187674183	56.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187700007	56.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187713371	56.0	Male	exclude	Not in authors health-screened Table S2
+S0187718826	57.0	Male	exclude	Not in authors health-screened Table S2
+S0187711386	57.0	Male	exclude	Not in authors health-screened Table S2
+S0187692978	57.0	Male	exclude	Not in authors health-screened Table S2
+S0187693571	57.0	Female	exclude	Not in authors health-screened Table S2
+S0187700237	57.0	Female	exclude	Not in authors health-screened Table S2
+S0187672864	57.0	Female	exclude	Not in authors health-screened Table S2
+S0187693301	57.0	Female	exclude	Not in authors health-screened Table S2
+S0187705978	57.0	Male	exclude	Not in authors health-screened Table S2
+S0187698474	57.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187715035	57.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187698617	57.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187697081	57.0	Male	exclude	Not in authors health-screened Table S2
+S0187702171	58.0	Male	exclude	Not in authors health-screened Table S2
+S0187688023	58.0	Male	exclude	Not in authors health-screened Table S2
+S0187714771	58.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187703674	59.0	Male	exclude	Not in authors health-screened Table S2
+S0187691563	59.0	Male	exclude	Not in authors health-screened Table S2
+S0187706380	59.0	Male	exclude	Not in authors health-screened Table S2
+S0187675009	59.0	Male	exclude	Not in authors health-screened Table S2
+S0187692025	59.0	Male	exclude	Not in authors health-screened Table S2
+S0187703275	59.0	Female	exclude	Not in authors health-screened Table S2
+S0187699847	59.0	Male	exclude	Not in authors health-screened Table S2
+S0187673746	59.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187673392	59.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187702347	59.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S01667968	59.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187691633	60.0	Female	exclude	Not in authors health-screened Table S2
+S0187707856	60.0	Female	exclude	Not in authors health-screened Table S2
+S0187703534	60.0	Male	exclude	Not in authors health-screened Table S2
+S0187702569	60.0	Female	exclude	Not in authors health-screened Table S2
+YD00777	60.0	Male	exclude	Not in authors health-screened Table S2
+S0187715224	60.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187705928	60.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187699835	60.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S019935066	60.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187698533	60.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187710299	60.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187705065	60.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187698211	60.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187702172	60.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187701638	60.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+SRGA36657	60.0	Female	exclude	Not in authors health-screened Table S2
+S0089761171	61.0	Male	exclude	Not in authors health-screened Table S2
+S0187699172	61.0	Female	exclude	Not in authors health-screened Table S2
+S0187689199	61.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187672944	61.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S019934707	61.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S019735025	61.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S019935116	61.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187702188	61.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187717629	61.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187710127	62.0	Female	exclude	Not in authors health-screened Table S2
+S0187714677	62.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187718828	62.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187698491	62.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S019935242	62.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187707993	62.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+YD00725	62.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187713528	62.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187714050	63.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S019935324	63.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187697024	63.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187699040	64.0	Male	exclude	Not in authors health-screened Table S2
+S0187701753	64.0	Female	exclude	Not in authors health-screened Table S2
+S0187714918	64.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187671941	64.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187699671	64.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187672082	64.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187687207	65.0	Male	exclude	Not in authors health-screened Table S2
+S0187705740	65.0	Male	exclude	Not in authors health-screened Table S2
+S0187702243	66.0	Male	exclude	Not in authors health-screened Table S2
+S0187707174	66.0	Female	exclude	Not in authors health-screened Table S2
+S0187686374	66.0	Female	exclude	Not in authors health-screened Table S2
+YD00844	66.0	Female	exclude	Not in authors health-screened Table S2
+S0187707485	66.0	Female	exclude	Not in authors health-screened Table S2
+S019934855	66.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S019934778	66.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187698907	66.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187692156	66.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187706011	66.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187703274	66.0	Female	exclude	Not in authors health-screened Table S2
+S0187675056	67.0	Female	exclude	Not in authors health-screened Table S2
+S0187706274	67.0	Male	exclude	Not in authors health-screened Table S2
+YD00753	67.0	Female	exclude	Not in authors health-screened Table S2
+S0187698229	67.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S019935100	67.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187708727	67.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187698096	67.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187701736	67.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187705072	67.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+YD00884	69.0	Female	exclude	Not in authors health-screened Table S2
+S0187698007	69.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187703779	70.0	Male	exclude	Not in authors health-screened Table S2
+S0187708027	70.0	Female	exclude	Not in authors health-screened Table S2
+S0187698447	70.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187673313	71.0	Male	exclude	Not in authors health-screened Table S2
+S0187686940	71.0	Male	exclude	Not in authors health-screened Table S2
+S0187702500	71.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187702086	71.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S019934752	71.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S019935189	71.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187706252	72.0	Female	exclude	Not in authors health-screened Table S2
+S019934974	72.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S019934550	72.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187693482	72.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187706310	73.0	Male	exclude	Not in authors health-screened Table S2
+S0187692450	73.0	Female	exclude	Not in authors health-screened Table S2
+S0187702834	73.0	Female	exclude	Not in authors health-screened Table S2
+S0187702507	73.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187672111	73.0	Male	exclude	Not in authors health-screened Table S2
+S0187705815	74.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187673340	75.0	Male	exclude	Not in authors health-screened Table S2
+YD00752	75.0	Male	exclude	Not in authors health-screened Table S2
+S0187708590	76.0	Male	exclude	Not in authors health-screened Table S2
+S019935131	76.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187686289	77.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S019934912	79.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187691893	80.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187707019	84.0	Male	exclude	Not in authors health-screened Table S2
+S019935183	90.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S019935182	90.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187702334	90.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S019934620	90.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187693981	90.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187702511	90.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187698419	90.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S019935054	90.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187713718	91.0	Female	exclude	Not in authors health-screened Table S2
+S0187710098	91.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S019935040	91.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187697977	91.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S019935103	91.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187705376	91.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187714569	92.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187702127	92.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S019935142	92.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S019934988	92.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S019934623	92.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187714258	93.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S019934710	93.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S019935212	93.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S019934636	93.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187698312	93.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S019935228	94.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187714872	94.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187706833	95.0	Male	exclude	Not in authors health-screened Table S2
+S0187702317	95.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187694131	95.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S019934759	95.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187705250	96.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187698483	97.0	Female	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187705314	98.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S0187694280	99.0	Male	include	Adult in screened complete-metadata subset with verified measurement IDs
+S019934859	101.0	Female	exclude	Not in authors health-screened Table S2
+S0187699340		Male	exclude	Not in authors health-screened Table S2
+S0187692903		Male	review	Missing age or sex in health-screened Table S2
+S0187685770		Male	review	Missing age or sex in health-screened Table S2
+S0187713080			review	Missing age or sex in health-screened Table S2
+S0187713314			review	Missing age or sex in health-screened Table S2
+S019934551			review	Missing age or sex in health-screened Table S2
+S0187689274			review	Missing age or sex in health-screened Table S2
+S0187689363		Male	review	Missing age or sex in health-screened Table S2
+S0187714815			review	Missing age or sex in health-screened Table S2
+S0187715584			review	Missing age or sex in health-screened Table S2
+S0187694797			review	Missing age or sex in health-screened Table S2
+S0187694954			review	Missing age or sex in health-screened Table S2
+S0187674081			review	Missing age or sex in health-screened Table S2
+S0187674118			review	Missing age or sex in health-screened Table S2
+S019935191			review	Missing age or sex in health-screened Table S2
+S019934890			review	Missing age or sex in health-screened Table S2
+S0187674116			review	Missing age or sex in health-screened Table S2
+S0187672228			review	Missing age or sex in health-screened Table S2
+S0187674239			review	Missing age or sex in health-screened Table S2
+S0187695745			review	Missing age or sex in health-screened Table S2
+S0187674867			review	Missing age or sex in health-screened Table S2
+S0187699788			review	Missing age or sex in health-screened Table S2
+S0187717650			review	Missing age or sex in health-screened Table S2
+S0187717634			review	Missing age or sex in health-screened Table S2
+S0187711094			review	Missing age or sex in health-screened Table S2
+S0187699915			review	Missing age or sex in health-screened Table S2
+S0187697262			review	Missing age or sex in health-screened Table S2
+S0187706799			review	Missing age or sex in health-screened Table S2
+S0187695904			review	Missing age or sex in health-screened Table S2
+S0187701159			review	Missing age or sex in health-screened Table S2
+S0187697379			review	Missing age or sex in health-screened Table S2
+S0187673682			review	Missing age or sex in health-screened Table S2
+S0187686439			review	Missing age or sex in health-screened Table S2
+S0187688147			review	Missing age or sex in health-screened Table S2
+S0187699668			review	Missing age or sex in health-screened Table S2
+S0187706695			review	Missing age or sex in health-screened Table S2
+S0187701530			review	Missing age or sex in health-screened Table S2
+S0187707121			review	Missing age or sex in health-screened Table S2
+S0187674707			review	Missing age or sex in health-screened Table S2
+S0187697646			review	Missing age or sex in health-screened Table S2
+S0187713792			review	Missing age or sex in health-screened Table S2
+S0187698440			review	Missing age or sex in health-screened Table S2
+S0187691928			review	Missing age or sex in health-screened Table S2
+S0187705984			review	Missing age or sex in health-screened Table S2
+S0187693683			review	Missing age or sex in health-screened Table S2
+S0187694870			review	Missing age or sex in health-screened Table S2
+S0187692522			review	Missing age or sex in health-screened Table S2
+S0187711229			review	Missing age or sex in health-screened Table S2
+S0187706738			review	Missing age or sex in health-screened Table S2
+S0187701293			review	Missing age or sex in health-screened Table S2
+S0187701398			review	Missing age or sex in health-screened Table S2
+S0187699806			review	Missing age or sex in health-screened Table S2
+S0187699936			review	Missing age or sex in health-screened Table S2
+S0187717104			review	Missing age or sex in health-screened Table S2
+S0187693395			review	Missing age or sex in health-screened Table S2
+S0187697133			review	Missing age or sex in health-screened Table S2
+S0187710535			review	Missing age or sex in health-screened Table S2
+S0187697153			review	Missing age or sex in health-screened Table S2
+SRGA36616		Male	review	Missing age or sex in health-screened Table S2
+S0187685746		Female	review	Missing age or sex in health-screened Table S2

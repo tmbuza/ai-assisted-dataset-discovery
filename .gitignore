@@ -1,64 +1,47 @@
-# =========================
-# Quarto / Knitr / Jupyter
-# =========================
-
-*_files/
-*_cache/
-*_freeze/
-
-# Quarto intermediate
+# Quarto working files
 .quarto/
+**/*.quarto_ipynb
 
-# =========================
-# Python (optional)
-# =========================
+# Learner reports and personal study inputs
+/reports/
+/data/my-study/*
+!/data/my-study/README.md
 
+# Local generated results
+/results/*/
+
+# Python environments and caches
 .venv/
 venv/
-env/
 __pycache__/
-*.pyc
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 .ipynb_checkpoints/
 
-# =========================
-# R (if ever used)
-# =========================
+# Local environment configuration
+.env
+.env.*
+!.env.example
 
-.Rhistory
-.RData
-.Rproj.user/
-
-# =========================
-# OS / Editor junk
-# =========================
-
+# Operating system files
 .DS_Store
+._*
 Thumbs.db
+Desktop.ini
+__MACOSX/
 
-# VS Code
-.vscode/
+# Temporary editor files and update notes
+*~
+*.swp
+*.swo
+UPDATE-*
 
-# macOS
-.AppleDouble
-.LSOverride
+# Local ZIP exports in the project root
+/*.zip
 
-# =========================
-# Logs
-# =========================
+# Keep docs/, CNAME, QMDs, scripts, tests, templates, assets/figures/,
+# data/source/, data/derived/, and reports-example/ under version control.
 
-*.log
-
-# =========================
-# Temporary files
-# =========================
-
-*.tmp
-*.temp
-
-# =========================
-# IMPORTANT: Keep docs/
-# =========================
-
-# Do NOT ignore docs/
-# This is required for GitHub Pages deployment
 /.quarto/

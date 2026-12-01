@@ -1,0 +1,63 @@
+---
+title: "Get started"
+---
+
+## Start by reading the evidence
+
+The main learning path works in a browser. Open the paper and repository records, inspect the included metadata tables, compare candidates, and explain a selection. AI and Python are optional aids rather than prerequisites for scientific judgment.
+
+[Preview the worked selection](00-preview-the-selection.qmd), then start with [Describe the need](01-describe-the-need.qmd).
+
+## Get the project
+
+Open [the GitHub repository](https://github.com/tmbuza/ai-assisted-dataset-discovery), choose **Code → Download ZIP**, and extract it. In VS Code, select **File → Open Folder** and open the folder that directly contains `_quarto.yml`, `scripts/`, `data/`, and `templates/`. Open **Terminal → New Terminal** there.
+
+If the GitHub repository has not yet been renamed, use the supplied revision ZIP. Updating or publishing the repository is separate from following this guide.
+
+## Reproduce the tables and figures
+
+Python 3.10 or later is required for the optional reproduction path. macOS/Linux:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python scripts/python/prepare_metadata.py
+python scripts/python/verify_metadata.py
+```
+
+Windows PowerShell:
+
+```powershell
+py -3 -m venv .venv
+.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+python scripts/python/prepare_metadata.py
+python scripts/python/verify_metadata.py
+```
+
+If PowerShell activation is restricted, use `.venv\Scripts\python.exe` in place of `python`; changing execution policy is unnecessary.
+
+The preparation script reads the bundled public supplementary workbook and ENA metadata. It never downloads sequencing reads. It writes derived tables in `data/derived/` and figures in `assets/figures/`. Re-running replaces generated files, so preserve manual notes in a separate report.
+
+## Files and records
+
+| Location | Purpose |
+|---|---|
+| `data/source/` | Unmodified public source evidence with provenance and hashes |
+| `data/derived/` | Selection tables, coverage summaries, and eligible identifiers |
+| `assets/figures/` | Figures generated from the verified metadata |
+| `templates/` | Blank brief, search log, comparison, and report |
+| `reports-example/` | Completed worked-example report |
+| `reports/` | Learner reports; ignored by Git |
+
+## Build the website locally
+
+Quarto is optional for readers and required only to rebuild the book:
+
+```bash
+quarto preview
+quarto render
+```
+
+After rendering, verify `docs/CNAME` contains `datasetdiscovery.complexdatainsights.com`. Source snapshots are bundled with the ZIP; the website publishes compact derived tables and figures rather than duplicating the entire supplementary workbook.

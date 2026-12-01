@@ -1,0 +1,28 @@
+---
+title: "Dataset selection report"
+format: html
+---
+
+## Question and dataset brief
+
+## Search record and candidate provenance
+
+## Evidence and candidate comparison
+
+## Selected study and exact sample subset
+
+## Metadata coverage figures
+
+State sources, denominators, age boundaries, sex label handling, and missingness rules.
+
+## Independent verification
+
+Record commands actually run, results, source versions and hashes. Separate programmatic agreement from scientific verification.
+
+## Suitability and limitations
+
+Explain health definitions, geography, covariates, repeated samples, access route, and unresolved mapping. Do not infer causal effects from dataset selection.
+
+## AI assistance
+
+## Original sources

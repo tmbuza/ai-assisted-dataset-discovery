@@ -1,0 +1,31 @@
+---
+title: "Apply the six steps to my study"
+---
+
+## 1. Describe the need
+
+Copy `templates/dataset-brief.md`. Specify the population, specimen, assay, outcome or comparison, observation unit, essential variables, and intended access route. Keep preferences separate from essentials.
+
+## 2. Find candidates
+
+Use `templates/search-log.tsv`. Record repository and literature queries, timestamps, filters, result caps, source links, and raw evidence paths. Reconcile duplicate studies and overlapping cohorts. A limited search is valid when labeled as such.
+
+## 3. Inspect evidence
+
+Follow source papers into supplementary metadata and archive records. Check values and identifiers rather than relying on titles. Save source versions and hashes. Document how clinical labels, sex categories, ages, and repeated samples were recorded.
+
+## 4. Compare suitability
+
+Complete `templates/candidate-comparison.tsv`. Mark essential requirements supported, failed, or unresolved. Among candidates that meet the essentials, explain tradeoffs in coverage, metadata, assay compatibility, and workload.
+
+## 5. Choose and verify
+
+Create a sample eligibility table with a decision and reason for every row. Check duplicate identifiers, missing required variables, out-of-scope ages, and measurement linkage. Where relevant, inspect age by sex coverage and missingness before and after filtering. Never rename identifiers just to force a match.
+
+Use the worked-example code as a transparent example, not a universal validator: it is intentionally specific to the verified workbook schema. Adapting another dataset requires its own source dictionary and checks.
+
+## 6. Explain the choice
+
+Write the report with the selected accession, exact sample subset, evidence, reasons for rejecting alternatives, uncertainties, and AI contribution. If no candidate meets the essentials, report no selection and identify the evidence or new search needed.
+
+Keep personal data in `data/my-study/` and reports in `reports/`; both are ignored by Git. Public-data examples do not authorize sharing private participant information with an AI service.

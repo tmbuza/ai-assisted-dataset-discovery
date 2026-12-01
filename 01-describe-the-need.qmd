@@ -1,0 +1,39 @@
+---
+title: "1. Describe the need"
+---
+
+## Turn the question into a dataset brief
+
+> Among adults described as healthy in the source study, how does stool microbiome composition vary with age and sex?
+
+We need a dataset that could support an observational composition analysis. We are selecting data, not demonstrating that either variable causes a microbial difference.
+
+| Essential requirement | Evidence needed |
+|---|---|
+| Human adults | Recorded age in years; restrict the example to age ≥18 |
+| Stool specimens | Source methods and sample descriptions |
+| Defined health context | Authors' recruitment/exclusion criteria and membership in their screened subset |
+| Age and sex available | Sample-linked values, interpretable labels, and missingness checks |
+| Comparable microbial measurements | A consistent assay and a link from metadata IDs to sequence records or a processed feature table |
+| Interpretable observation unit | Unique sample IDs; explicit limits on whether samples are independent participants |
+| Usable data | Public source evidence and a documented route to the microbiome measurements |
+
+Age must span a useful range within recorded sex categories. Group counts and overlap should be inspected rather than replaced by an arbitrary minimum or an unsupported power claim.
+
+## Keep preferences separate
+
+A single cohort, convenient processed tables, clear identifiers, and a manageable data size make a teaching example easier. They do not compensate for missing age, ambiguous health definitions, or an unusable sample link.
+
+The main example may select a processed-data route if the feature-table IDs match the metadata. A raw-data route additionally needs an exact run mapping. Record the distinction so a technical mapping limitation does not silently change the scientific question.
+
+## Define “healthy” and “sex” carefully
+
+“Healthy” means the source study's documented screening definition. It does not mean free from every disease or representative of all healthy adults. Preserve the authors' recorded sex categories and their definition; do not infer gender identity or recode unknown labels to fit a binary chart.
+
+## AI assistance
+
+> I need public data to investigate age- and sex-associated stool microbiome composition among adults described as healthy. Help turn this into a dataset brief. Separate essential requirements from preferences. Identify evidence needed for health status, age, sex, sample identity, and microbial measurements. Do not recommend or invent accessions yet.
+
+**Human check:** remove requirements unrelated to the question and clarify ambiguous terms before searching. Save the brief with the date and any later amendments.
+
+**Output:** a completed [dataset brief](templates/dataset-brief.md). Continue to [Find candidates](02-find-candidates.qmd).

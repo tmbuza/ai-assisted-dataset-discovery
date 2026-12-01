@@ -1,0 +1,42 @@
+---
+title: "6. Explain the choice"
+---
+
+## Write a selection report a reader can check
+
+A good report connects the intended question to the chosen data, sample subset, evidence, and limits. Use [the report template](templates/selection-report.qmd) and compare it with [the completed example](reports-example/selection-report.md).
+
+Include:
+
+- The question and essential requirements, including the ≥18 adult rule.
+- Search sources, exact queries, dates, caps, and how inherited comparison candidates were introduced.
+- Candidate decisions with original evidence and unresolved issues.
+- The selected study, exact metadata/sample identifiers, and supported access route.
+- Age and sex coverage figures with denominators and source captions.
+- Independent verification results and source hashes.
+- Health-definition limits, population coverage, confounding, and sample-independence uncertainty.
+- AI assistance and how its suggestions were checked.
+
+## Suggested explanation pattern
+
+> We selected this study and the documented adult subset because the source evidence supports the required stool context, health-screening definition, age and sex variables, and linkage to microbial measurements. Coverage plots show where age and sex comparisons may be sparse. Selection supports a proposed observational analysis; microbial differences have not been tested in this discovery exercise.
+
+Replace this generic wording with the actual verified counts, identifiers, route, and limitations from Step 5. Do not invent a successful raw-data handoff if only processed-feature linkage has been verified.
+
+## AI report review
+
+> Review this draft against the supplied brief, comparison table, metadata summaries, source excerpts, selected IDs, and verification results. Separate observations from judgments. Flag unsupported claims about healthy status, representativeness, sex definitions, independence, or causality. Revise using supplied evidence only and retain unresolved limitations.
+
+Record the tool/model and date when known, contribution, accepted suggestions, and human checks. State explicitly if no AI was used.
+
+## Finish discovery before moving on
+
+The final package is a justified study/sample selection. Data downloads, file checksums, storage, and acquisition logs belong in [Public Sequencing Data Acquisition](https://ngsdata.complexdatainsights.com/). Biological quality control and age/sex association testing belong in the analysis stage.
+
+To render a learner report, save it in `reports/` and run:
+
+```bash
+quarto render reports/my-selection-report.qmd --to html
+```
+
+Reports are ignored by Git. [Apply the workflow to my study](07-my-study.qmd).

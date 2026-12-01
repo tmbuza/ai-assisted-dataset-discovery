@@ -1,62 +1,38 @@
 project:
   type: book
   output-dir: docs
-
-bibliography: library/references.bib
-date: last-modified
-date-format: "MMM YYYY"
+  resources:
+    - CNAME
 
 book:
-  title: "CDI Systematic Dataset Discovery"
-  subtitle: "From Research Questions to Eligible Public Omics Studies"
-
+  title: "AI-Assisted Dataset Discovery"
+  subtitle: "A clear path from a research question to a suitable dataset"
+  site-url: https://datasetdiscovery.complexdatainsights.com
+  repo-url: https://github.com/tmbuza/ai-assisted-dataset-discovery
   chapters:
-  - index.qmd
-
-  - part: "Foundation"
-    chapters:
-      - 00-preface-and-overview.qmd
-      - 01-why-dataset-discovery-matters.qmd
-      - 02-research-questions-and-objectives.qmd
-
-  - part: "Discovery System"
-    chapters:
-      - 03-data-sources-and-repositories.qmd
-      - 04-search-strategy-development.qmd
-      - 05-eligibility-criteria.qmd
-
-  - part: "Screening and Prioritization"
-    chapters:
-      - 06-dataset-screening.qmd
-      - 07-study-prioritization.qmd
-      - 08-included-study-assembly.qmd
-
-  - part: "Case Study"
-    chapters:
-      - 09-case-study-healthy-human-gut-microbiome.qmd
-
-  - part: "Reference"
-    chapters:
-      - 999-references.qmd
-
+    - index.qmd
+    - 00-get-started.qmd
+    - 00-preview-the-selection.qmd
+    - part: "Worked example: age, sex, and the healthy adult gut microbiome"
+      chapters:
+        - 01-describe-the-need.qmd
+        - 02-find-candidates.qmd
+        - 03-inspect-the-evidence.qmd
+        - 04-compare-suitability.qmd
+        - 05-choose-and-verify.qmd
+        - 06-explain-the-choice.qmd
+    - 07-my-study.qmd
+    - 99-inputs-and-checks.qmd
+    - 999-references.qmd
 format:
   html:
-    toc: true
-    toc-depth: 3
-    number-sections: false
-    number-depth: 2
-    smooth-scroll: true
-    anchor-sections: true
-    link-external-icon: true
+    theme: cosmo
     css: assets/css/cdi.css
-    code-fold: true
-    mermaid:
-      theme: forest
-
+    toc: true
+    toc-depth: 2
+    number-sections: false
+    code-copy: true
+    code-fold: false
+    link-external-newwindow: true
 execute:
-  echo: true
-  warning: false
-  message: false
-  freeze: auto
-  working-dir: .
-
+  eval: false

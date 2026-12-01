@@ -1,0 +1,29 @@
+---
+title: "References and original evidence"
+---
+
+## Main worked example
+
+Wu J., Shen H., Lv Y., He J., Xie X., Xu Z., Yang P., Qian W., Bai T., and Hou X. (2024). *Age over sex: evaluating gut microbiota differences in healthy Chinese populations.* Frontiers in Microbiology 15:1412991. [DOI: 10.3389/fmicb.2024.1412991](https://doi.org/10.3389/fmicb.2024.1412991). [PMC full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC11224521/).
+
+Sources used directly: article methods and data availability; public supplementary Table_1.XLSX, sheets S1, S2, S3 and S9; [publisher supplementary index](https://www.frontiersin.org/api/v4/articles/1412991/supplemental-data). Credit for the original data belongs to the authors. The article states a CC BY license; preserve source attribution when reusing the supplementary material.
+
+- [PRJNA1114722, BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1114722).
+- [PRJNA1114722, original ENA project XML](https://www.ebi.ac.uk/ena/browser/api/xml/PRJNA1114722).
+- ENA run report: exact request and source response in `data/source/provenance.tsv` and `PRJNA1114722-runs.tsv`.
+
+## Contrast candidates
+
+- [PRJNA802976, ENA project XML](https://www.ebi.ac.uk/ena/browser/api/xml/PRJNA802976): infancy and systemic antibiotic treatment. Excluded for the adult objective.
+- [PRJNA322554, ENA project XML](https://www.ebi.ac.uk/ena/browser/api/xml/PRJNA322554): early infant microbiome and maternal diet, with maternal and infant sampling described. Eligible maternal baseline status was not established in this review.
+
+## Primary documentation
+
+- [Europe PMC REST services](https://europepmc.org/RestfulWebService): literature queries and source retrieval.
+- [ENA Portal API](https://www.ebi.ac.uk/ena/portal/api/): archive metadata fields and queries.
+- [NCBI BioSample](https://www.ncbi.nlm.nih.gov/biosample/): biological source records.
+- [NCBI SRA documentation](https://www.ncbi.nlm.nih.gov/sra/docs/): study, experiment and run records.
+- [Quarto books](https://quarto.org/docs/books/): HTML book generation.
+- [pandas read_excel](https://pandas.pydata.org/docs/reference/api/pandas.read_excel.html): explicit header and missing-value handling.
+
+Exact source bytes, hashes and retrieval dates are retained with the project. These references support discovery and metadata interpretation, not a claim that this exercise reproduced the paper's biological results.
