@@ -1,0 +1,19 @@
+cohort	field	present	missing	denominator	percent_present
+All recruited (S1)	age_years	958	60	1018	94.10609037328095
+All recruited (S1)	sex_recorded	961	57	1018	94.4007858546169
+All recruited (S1)	bmi	541	477	1018	53.143418467583494
+All recruited (S1)	province	952	66	1018	93.51669941060904
+All recruited (S1)	smoking	1018	0	1018	100.0
+All recruited (S1)	drug_recorded	1018	0	1018	100.0
+Health-screened (S2)	age_years	616	59	675	91.25925925925925
+Health-screened (S2)	sex_recorded	618	57	675	91.55555555555556
+Health-screened (S2)	bmi	284	391	675	42.074074074074076
+Health-screened (S2)	province	647	28	675	95.85185185185185
+Health-screened (S2)	smoking	675	0	675	100.0
+Health-screened (S2)	drug_recorded	675	0	675	100.0
+Selected adults	age_years	280	0	280	100.0
+Selected adults	sex_recorded	280	0	280	100.0
+Selected adults	bmi	280	0	280	100.0
+Selected adults	province	255	25	280	91.07142857142857
+Selected adults	smoking	280	0	280	100.0
+Selected adults	drug_recorded	280	0	280	100.0

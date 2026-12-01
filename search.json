@@ -1,0 +1,729 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "AI-Assisted Dataset Discovery",
+    "section": "",
+    "text": "Find data that can answer the question\nA dataset is useful when its biological context, study design, assay, and metadata fit the intended research. This practical guide shows how to search for candidates, inspect the evidence, and explain a defensible selection.\nDescribe the need → Find candidates → Inspect evidence → Compare suitability → Choose and verify → Explain the choice\nPreview the selection · Get started · Apply it to my study",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>AI-Assisted Dataset Discovery</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#find-data-that-can-answer-the-question",
+    "href": "index.html#find-data-that-can-answer-the-question",
+    "title": "AI-Assisted Dataset Discovery",
+    "section": "",
+    "text": "One question throughout\n\n\n\nAmong adults described as healthy in the source study, how does stool microbiome composition vary with age and sex?\nThis question guides every dataset selection decision. The worked example shows how to find candidate studies, check their health definitions and sample metadata, and select a dataset with usable age, sex, and microbiome information.\nFigures reveal age and sex coverage, group imbalances, and missing metadata. The final selection explains why the dataset fits the question, which samples are eligible, and what limitations remain.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>AI-Assisted Dataset Discovery</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#what-learners-will-produce",
+    "href": "index.html#what-learners-will-produce",
+    "title": "AI-Assisted Dataset Discovery",
+    "section": "What learners will produce",
+    "text": "What learners will produce\nA dataset brief, documented candidate search, evidence table, side-by-side comparison, eligible sample list, and short selection report. Exact source records and reproducible checks support the worked example.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>AI-Assisted Dataset Discovery</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#humanaihuman",
+    "href": "index.html#humanaihuman",
+    "title": "AI-Assisted Dataset Discovery",
+    "section": "Human–AI–Human",
+    "text": "Human–AI–Human\nA person defines the question. AI can suggest search terms, organize supplied evidence, and challenge a proposed explanation. A person verifies the original records and makes the final selection. Every AI prompt has a concrete task and a human check; completing the guide does not require paid AI access.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>AI-Assisted Dataset Discovery</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#scope",
+    "href": "index.html#scope",
+    "title": "AI-Assisted Dataset Discovery",
+    "section": "Scope",
+    "text": "Scope\nThis is a bounded teaching example of dataset discovery and selection. The figures describe sample metadata and suitability; they do not test microbial associations. Sequencing file downloads, checksum validation of those files, and storage belong in the separate Public Sequencing Data Acquisition guide. Statistical analysis follows in an assay-specific analysis guide.\nThis workflow shares the question, search, and eligibility stages used in evidence synthesis. Here, the goal is to select suitable public data; combining evidence across studies requires additional methods.\nUpdated December 2026 · Complex Data Insights",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>AI-Assisted Dataset Discovery</span>"
+    ]
+  },
+  {
+    "objectID": "00-get-started.html",
+    "href": "00-get-started.html",
+    "title": "Get started",
+    "section": "",
+    "text": "Start by reading the evidence\nThe main learning path works in a browser. Open the paper and repository records, inspect the included metadata tables, compare candidates, and explain a selection. AI and Python are optional aids rather than prerequisites for scientific judgment.\nPreview the worked selection, then start with Describe the need.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Get started</span>"
+    ]
+  },
+  {
+    "objectID": "00-get-started.html#get-the-project",
+    "href": "00-get-started.html#get-the-project",
+    "title": "Get started",
+    "section": "Get the project",
+    "text": "Get the project\nOpen the GitHub repository, choose Code → Download ZIP, and extract it. In VS Code, select File → Open Folder and open the folder that directly contains _quarto.yml, scripts/, data/, and templates/. Open Terminal → New Terminal there.\nIf the GitHub repository has not yet been renamed, use the supplied revision ZIP. Updating or publishing the repository is separate from following this guide.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Get started</span>"
+    ]
+  },
+  {
+    "objectID": "00-get-started.html#reproduce-the-tables-and-figures",
+    "href": "00-get-started.html#reproduce-the-tables-and-figures",
+    "title": "Get started",
+    "section": "Reproduce the tables and figures",
+    "text": "Reproduce the tables and figures\nPython 3.10 or later is required for the optional reproduction path. macOS/Linux:\npython3 -m venv .venv\nsource .venv/bin/activate\npython -m pip install --upgrade pip\npython -m pip install -r requirements.txt\npython scripts/python/prepare_metadata.py\npython scripts/python/verify_metadata.py\nWindows PowerShell:\npy -3 -m venv .venv\n.venv\\Scripts\\Activate.ps1\npython -m pip install -r requirements.txt\npython scripts/python/prepare_metadata.py\npython scripts/python/verify_metadata.py\nIf PowerShell activation is restricted, use .venv\\Scripts\\python.exe in place of python; changing execution policy is unnecessary.\nThe preparation script reads the bundled public supplementary workbook and ENA metadata. It never downloads sequencing reads. It writes derived tables in data/derived/ and figures in assets/figures/. Re-running replaces generated files, so preserve manual notes in a separate report.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Get started</span>"
+    ]
+  },
+  {
+    "objectID": "00-get-started.html#files-and-records",
+    "href": "00-get-started.html#files-and-records",
+    "title": "Get started",
+    "section": "Files and records",
+    "text": "Files and records\n\n\n\n\n\n\n\nLocation\nPurpose\n\n\n\n\ndata/source/\nUnmodified public source evidence with provenance and hashes\n\n\ndata/derived/\nSelection tables, coverage summaries, and eligible identifiers\n\n\nassets/figures/\nFigures generated from the verified metadata\n\n\ntemplates/\nBlank brief, search log, comparison, and report\n\n\nreports-example/\nCompleted worked-example report\n\n\nreports/\nLearner reports; ignored by Git",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Get started</span>"
+    ]
+  },
+  {
+    "objectID": "00-get-started.html#build-the-website-locally",
+    "href": "00-get-started.html#build-the-website-locally",
+    "title": "Get started",
+    "section": "Build the website locally",
+    "text": "Build the website locally\nQuarto is optional for readers and required only to rebuild the book:\nquarto preview\nquarto render\nAfter rendering, verify docs/CNAME contains datasetdiscovery.complexdatainsights.com. Source snapshots are bundled with the ZIP; the website publishes compact derived tables and figures rather than duplicating the entire supplementary workbook.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Get started</span>"
+    ]
+  },
+  {
+    "objectID": "00-preview-the-selection.html",
+    "href": "00-preview-the-selection.html",
+    "title": "Preview: what a justified selection looks like",
+    "section": "",
+    "text": "A question, a candidate, and a verified sample subset\nThe example asks whether public data could support an observational study of age- and sex-associated stool microbiome composition among adults described as healthy by the original authors.\nSelected study: Wu et al. (2024), PRJNA1114722. Selected subset: 280 sample records from Table S3 with age ≥18: 123 recorded Female and 157 Male, ages 18–99. Each selected ID matches a row in the supplied genus table (S9) and exactly one sample alias/run in the bundled ENA report.\nThis is a justified choice for the bounded learning exercise. It is not a claim that the study represents all healthy adults or that either variable has a demonstrated microbial effect in this guide.\nDownload the eligible metadata · Sample identifiers · Archive run identifiers",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Preview: what a justified selection looks like</span>"
+    ]
+  },
+  {
+    "objectID": "00-preview-the-selection.html#does-age-coverage-overlap-by-recorded-sex",
+    "href": "00-preview-the-selection.html#does-age-coverage-overlap-by-recorded-sex",
+    "title": "Preview: what a justified selection looks like",
+    "section": "1. Does age coverage overlap by recorded sex?",
+    "text": "1. Does age coverage overlap by recorded sex?\n\n\n\n\n\n\nFigure 3.1: Age distribution of the 280 selected adult sample records, split by recorded Female and Male categories.\n\n\n\nWhat it shows: observed adult age coverage using the same five-year bins and count scale. Counts differ partly because the sex categories have different sample totals.\nSelection implication: inspect sparse ages and overlap before promising a joint age/sex analysis. The plot is not a test of microbial variation, and cross-sectional age differences do not establish within-person aging.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Preview: what a justified selection looks like</span>"
+    ]
+  },
+  {
+    "objectID": "00-preview-the-selection.html#which-agesex-cells-are-sparse",
+    "href": "00-preview-the-selection.html#which-agesex-cells-are-sparse",
+    "title": "Preview: what a justified selection looks like",
+    "section": "2. Which age/sex cells are sparse?",
+    "text": "2. Which age/sex cells are sparse?\n\n\n\n\n\n\nFigure 3.2: Counts of selected adult sample records by three descriptive age bands and recorded sex.\n\n\n\n\n\n\nAge band\nFemale\nMale\nTotal\n\n\n\n\n18–39\n27\n55\n82\n\n\n40–59\n56\n53\n109\n\n\n60–99\n40\n49\n89\n\n\nTotal\n123\n157\n280\n\n\n\nSelection implication: younger adults are less balanced by sex than the middle age band. These bands describe coverage; a later analysis may model age continuously. Nonempty cells do not demonstrate adequate statistical power.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Preview: what a justified selection looks like</span>"
+    ]
+  },
+  {
+    "objectID": "00-preview-the-selection.html#how-complete-are-the-metadata",
+    "href": "00-preview-the-selection.html#how-complete-are-the-metadata",
+    "title": "Preview: what a justified selection looks like",
+    "section": "3. How complete are the metadata?",
+    "text": "3. How complete are the metadata?\n\n\n\n\n\n\nFigure 3.3: Metadata completeness in the recruited cohort, authors’ health-screened subset, and selected adults.\n\n\n\nWhat it shows: nonmissing values with an explicit denominator for each cohort. All selected adults have age, sex, and BMI, but 25 lack province information. The original recruited cohort contains 60 missing ages and 57 missing sex values; these counts overlap and must not simply be added.\nImportant parsing decision: the literal string None in the Drug column is a recorded answer and is retained. NA, blanks and declared unknown markers are missing. A populated field is not proof that its value is accurate or clinically verified.\nAll three figures were generated from the unmodified public supplementary workbook, not from reconstructed publication totals or invented data. PNG and SVG versions are included. Inspect the underlying counts and completeness table.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Preview: what a justified selection looks like</span>"
+    ]
+  },
+  {
+    "objectID": "00-preview-the-selection.html#what-is-verified-and-what-remains-limited",
+    "href": "00-preview-the-selection.html#what-is-verified-and-what-remains-limited",
+    "title": "Preview: what a justified selection looks like",
+    "section": "What is verified, and what remains limited?",
+    "text": "What is verified, and what remains limited?\n\n\n\n\n\n\n\nVerified in this exercise\nLimitation to retain\n\n\n\n\nExact age/sex values and adult filtering\nNo independent clinical verification\n\n\nMembership in the authors’ screened subset\n“Healthy” retains their recruitment and exclusion definition\n\n\nExact sample IDs in S9 and ENA\nNo separate donor key was verified; authors describe individuals\n\n\nPresence of archived run/file metadata\nSequence files were not downloaded or quality assessed\n\n\nCoverage by age and recorded sex\nNo microbial association or causal effect was tested\n\n\n\nSources: Wu et al. (2024), supplementary Tables S1–S3 and S9; dated ENA metadata in data/source/. Start the six-step workflow.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Preview: what a justified selection looks like</span>"
+    ]
+  },
+  {
+    "objectID": "01-describe-the-need.html",
+    "href": "01-describe-the-need.html",
+    "title": "1. Describe the need",
+    "section": "",
+    "text": "Turn the question into a dataset brief\nWe need a dataset that could support an observational composition analysis. We are selecting data, not demonstrating that either variable causes a microbial difference.\nAge must span a useful range within recorded sex categories. Group counts and overlap should be inspected rather than replaced by an arbitrary minimum or an unsupported power claim.",
+    "crumbs": [
+      "Worked example: age, sex, and the healthy adult gut microbiome",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>1. Describe the need</span>"
+    ]
+  },
+  {
+    "objectID": "01-describe-the-need.html#turn-the-question-into-a-dataset-brief",
+    "href": "01-describe-the-need.html#turn-the-question-into-a-dataset-brief",
+    "title": "1. Describe the need",
+    "section": "",
+    "text": "Among adults described as healthy in the source study, how does stool microbiome composition vary with age and sex?\n\n\n\n\n\n\n\n\n\nEssential requirement\nEvidence needed\n\n\n\n\nHuman adults\nRecorded age in years; restrict the example to age ≥18\n\n\nStool specimens\nSource methods and sample descriptions\n\n\nDefined health context\nAuthors’ recruitment/exclusion criteria and membership in their screened subset\n\n\nAge and sex available\nSample-linked values, interpretable labels, and missingness checks\n\n\nComparable microbial measurements\nA consistent assay and a link from metadata IDs to sequence records or a processed feature table\n\n\nInterpretable observation unit\nUnique sample IDs; explicit limits on whether samples are independent participants\n\n\nUsable data\nPublic source evidence and a documented route to the microbiome measurements",
+    "crumbs": [
+      "Worked example: age, sex, and the healthy adult gut microbiome",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>1. Describe the need</span>"
+    ]
+  },
+  {
+    "objectID": "01-describe-the-need.html#keep-preferences-separate",
+    "href": "01-describe-the-need.html#keep-preferences-separate",
+    "title": "1. Describe the need",
+    "section": "Keep preferences separate",
+    "text": "Keep preferences separate\nA single cohort, convenient processed tables, clear identifiers, and a manageable data size make a teaching example easier. They do not compensate for missing age, ambiguous health definitions, or an unusable sample link.\nThe main example may select a processed-data route if the feature-table IDs match the metadata. A raw-data route additionally needs an exact run mapping. Record the distinction so a technical mapping limitation does not silently change the scientific question.",
+    "crumbs": [
+      "Worked example: age, sex, and the healthy adult gut microbiome",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>1. Describe the need</span>"
+    ]
+  },
+  {
+    "objectID": "01-describe-the-need.html#define-healthy-and-sex-carefully",
+    "href": "01-describe-the-need.html#define-healthy-and-sex-carefully",
+    "title": "1. Describe the need",
+    "section": "Define “healthy” and “sex” carefully",
+    "text": "Define “healthy” and “sex” carefully\n“Healthy” means the source study’s documented screening definition. It does not mean free from every disease or representative of all healthy adults. Preserve the authors’ recorded sex categories and their definition; do not infer gender identity or recode unknown labels to fit a binary chart.",
+    "crumbs": [
+      "Worked example: age, sex, and the healthy adult gut microbiome",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>1. Describe the need</span>"
+    ]
+  },
+  {
+    "objectID": "01-describe-the-need.html#ai-assistance",
+    "href": "01-describe-the-need.html#ai-assistance",
+    "title": "1. Describe the need",
+    "section": "AI assistance",
+    "text": "AI assistance\n\nI need public data to investigate age- and sex-associated stool microbiome composition among adults described as healthy. Help turn this into a dataset brief. Separate essential requirements from preferences. Identify evidence needed for health status, age, sex, sample identity, and microbial measurements. Do not recommend or invent accessions yet.\n\nHuman check: remove requirements unrelated to the question and clarify ambiguous terms before searching. Save the brief with the date and any later amendments.\nOutput: a completed dataset brief. Continue to Find candidates.",
+    "crumbs": [
+      "Worked example: age, sex, and the healthy adult gut microbiome",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>1. Describe the need</span>"
+    ]
+  },
+  {
+    "objectID": "02-find-candidates.html",
+    "href": "02-find-candidates.html",
+    "title": "2. Find candidates",
+    "section": "",
+    "text": "Search for evidence, not a promising title alone\nStart with a few concept groups and adapt the syntax to the source:\nUse a literature search to find descriptions and supplementary metadata, then follow the stated accession into a sequence archive. A repository-first search can also find studies missing from a title/abstract query. Do not require every eligibility fact to appear in the title: screen the original evidence later.",
+    "crumbs": [
+      "Worked example: age, sex, and the healthy adult gut microbiome",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>2. Find candidates</span>"
+    ]
+  },
+  {
+    "objectID": "02-find-candidates.html#search-for-evidence-not-a-promising-title-alone",
+    "href": "02-find-candidates.html#search-for-evidence-not-a-promising-title-alone",
+    "title": "2. Find candidates",
+    "section": "",
+    "text": "Concept\nSearch terms to explore\n\n\n\n\nBiological context\ngut microbiome, gut microbiota, stool, fecal, faecal\n\n\nPopulation\nhuman, adult, healthy\n\n\nMetadata needed\nage, sex, demographic, supplementary metadata\n\n\nData source\nBioProject, SRA, ENA, supplementary table",
+    "crumbs": [
+      "Worked example: age, sex, and the healthy adult gut microbiome",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>2. Find candidates</span>"
+    ]
+  },
+  {
+    "objectID": "02-find-candidates.html#a-bounded-recorded-search",
+    "href": "02-find-candidates.html#a-bounded-recorded-search",
+    "title": "2. Find candidates",
+    "section": "A bounded, recorded search",
+    "text": "A bounded, recorded search\nThe bundled search evidence records the exact Europe PMC query, timestamp, response, result count, and page size. It is a limited first-pass search for a teaching example, not an exhaustive systematic review. Query syntax and retrieval caps matter.\nA source-linked result leads to Wu et al. (2024), Age over sex: evaluating gut microbiota differences in healthy Chinese populations, DOI 10.3389/fmicb.2024.1412991. Its data availability statement names PRJNA1114722. That is a reason to investigate, not yet a reason to include.\nOpen the paper · Open the project",
+    "crumbs": [
+      "Worked example: age, sex, and the healthy adult gut microbiome",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>2. Find candidates</span>"
+    ]
+  },
+  {
+    "objectID": "02-find-candidates.html#build-a-small-comparison-set",
+    "href": "02-find-candidates.html#build-a-small-comparison-set",
+    "title": "2. Find candidates",
+    "section": "Build a small comparison set",
+    "text": "Build a small comparison set\n\n\n\n\n\n\n\n\nCandidate\nHow it entered the example\nInitial question\n\n\n\n\nPRJNA1114722\nTargeted literature discovery and accession follow-up\nCan the screened adults and their microbiome IDs be recovered?\n\n\nPRJNA802976\nInherited candidate from the earlier guide\nDoes an infant antibiotic study meet an adult brief?\n\n\nPRJNA322554\nInherited comparison from the earlier guide\nCan maternal samples be separated and their eligibility verified?\n\n\n\nThe inherited candidates are explicitly not described as hits from the new search. They are useful contrasts for learning how to reject or leave unresolved a superficially relevant project.",
+    "crumbs": [
+      "Worked example: age, sex, and the healthy adult gut microbiome",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>2. Find candidates</span>"
+    ]
+  },
+  {
+    "objectID": "02-find-candidates.html#avoid-counting-the-same-study-twice",
+    "href": "02-find-candidates.html#avoid-counting-the-same-study-twice",
+    "title": "2. Find candidates",
+    "section": "Avoid counting the same study twice",
+    "text": "Avoid counting the same study twice\nA paper, BioProject, ENA study alias, sample accession, and run accession can refer to linked parts of one study. Record their relationships. Reused cohorts across publications also require reconciliation; distinct accessions alone do not establish independence.",
+    "crumbs": [
+      "Worked example: age, sex, and the healthy adult gut microbiome",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>2. Find candidates</span>"
+    ]
+  },
+  {
+    "objectID": "02-find-candidates.html#ai-assistance",
+    "href": "02-find-candidates.html#ai-assistance",
+    "title": "2. Find candidates",
+    "section": "AI assistance",
+    "text": "AI assistance\n\nSuggest a small set of literature and repository queries for this dataset brief. Explain what each query may miss. For any proposed candidate, provide a verifiable source link and mark unverified claims. Do not assume that “control” means healthy or that a public accession proves suitability.\n\nHuman check: open every proposed source, record the actual query and date, and keep raw search evidence. Do not paste AI-generated accession lists into the selection table without checking them.\nOutput: a search log and source-linked shortlist. Continue to Inspect the evidence.",
+    "crumbs": [
+      "Worked example: age, sex, and the healthy adult gut microbiome",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>2. Find candidates</span>"
+    ]
+  },
+  {
+    "objectID": "03-inspect-the-evidence.html",
+    "href": "03-inspect-the-evidence.html",
+    "title": "3. Inspect the evidence",
+    "section": "",
+    "text": "Read the source at three levels\nFor PRJNA1114722, the paper describes 16S V3–V4 stool sequencing. It distinguishes the recruited cohort, a health-screened subset, and a further subset with age and sex information. The selected dataset must be defined at the sample level; downloading a whole project would not enforce adult eligibility.",
+    "crumbs": [
+      "Worked example: age, sex, and the healthy adult gut microbiome",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>3. Inspect the evidence</span>"
+    ]
+  },
+  {
+    "objectID": "03-inspect-the-evidence.html#read-the-source-at-three-levels",
+    "href": "03-inspect-the-evidence.html#read-the-source-at-three-levels",
+    "title": "3. Inspect the evidence",
+    "section": "",
+    "text": "Study: recruitment, health screening, specimen type, assay, and design in the paper and supplementary methods.\nSample: actual ages, recorded sex, screened-subset membership, identifiers, and missing values in the workbook.\nMeasurement: matching metadata IDs to processed microbial features and/or archived runs.",
+    "crumbs": [
+      "Worked example: age, sex, and the healthy adult gut microbiome",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>3. Inspect the evidence</span>"
+    ]
+  },
+  {
+    "objectID": "03-inspect-the-evidence.html#read-the-tables-before-applying-filters",
+    "href": "03-inspect-the-evidence.html#read-the-tables-before-applying-filters",
+    "title": "3. Inspect the evidence",
+    "section": "Read the tables before applying filters",
+    "text": "Read the tables before applying filters\nThe extraction script records the exact source sheet and header fields. Open the input dictionary and the source provenance record. The original workbook remains unchanged.\nThe age/sex figures on the preview page are descriptive selection checks. A similar number of samples in broad age bands can still hide poor overlap between recorded sex categories.",
+    "crumbs": [
+      "Worked example: age, sex, and the healthy adult gut microbiome",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>3. Inspect the evidence</span>"
+    ]
+  },
+  {
+    "objectID": "03-inspect-the-evidence.html#check-the-meaning-of-a-value",
+    "href": "03-inspect-the-evidence.html#check-the-meaning-of-a-value",
+    "title": "3. Inspect the evidence",
+    "section": "Check the meaning of a value",
+    "text": "Check the meaning of a value\n\n\n\n\n\n\n\n\nObservation\nAllowed interpretation\nInterpretation requiring more evidence\n\n\n\n\nAge present\nA recorded age can support adult screening\nAge is free from measurement or transcription error\n\n\nSex label present\nThe supplied category can be preserved\nA particular biological or identity definition was measured\n\n\nMember of authors’ healthy subset\nMeets their reported screening process\nUniversally healthy or population representative\n\n\nID in microbial feature table\nMeasurement-to-metadata linkage is possible\nReprocessed reads are valid or an association is significant\n\n\nRun mapped to a sample alias\nA repository link exists\nEvery run is an independent participant",
+    "crumbs": [
+      "Worked example: age, sex, and the healthy adult gut microbiome",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>3. Inspect the evidence</span>"
+    ]
+  },
+  {
+    "objectID": "03-inspect-the-evidence.html#use-completeness-as-a-diagnostic",
+    "href": "03-inspect-the-evidence.html#use-completeness-as-a-diagnostic",
+    "title": "3. Inspect the evidence",
+    "section": "Use completeness as a diagnostic",
+    "text": "Use completeness as a diagnostic\nCount missing fields before filtering and after selecting adults. Report the denominator. If completeness is calculated only after removing incomplete records, a 100% bar describes the selected subset rather than the original cohort.",
+    "crumbs": [
+      "Worked example: age, sex, and the healthy adult gut microbiome",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>3. Inspect the evidence</span>"
+    ]
+  },
+  {
+    "objectID": "03-inspect-the-evidence.html#ai-assistance",
+    "href": "03-inspect-the-evidence.html#ai-assistance",
+    "title": "3. Inspect the evidence",
+    "section": "AI assistance",
+    "text": "AI assistance\n\nUse only these source excerpts and metadata headers. List supported facts, missing information, and possible contradictions with the dataset brief. For every conclusion, name the source field or passage. Preserve the authors’ definition of healthy and flag ambiguous sex labels or sample identifiers.\n\nHuman check: compare claims with the workbook and original methods. Record uncertainty rather than filling gaps with assumptions.\nOutput: an evidence table and metadata coverage figures. Continue to Compare suitability.",
+    "crumbs": [
+      "Worked example: age, sex, and the healthy adult gut microbiome",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>3. Inspect the evidence</span>"
+    ]
+  },
+  {
+    "objectID": "04-compare-suitability.html",
+    "href": "04-compare-suitability.html",
+    "title": "4. Compare suitability",
+    "section": "",
+    "text": "Use essential requirements, then explain tradeoffs\nA high convenience score cannot compensate for missing age or unverified biological eligibility. The revised workflow therefore uses an explicit evidence comparison rather than a generic summed ranking.\nPRJNA802976 is described in its original project record as a study of systemic antibiotics in infancy. PRJNA322554 describes early infant microbiomes and maternal diet and mentions maternal sampling. The latter is therefore not excluded merely because “infant” occurs in its title: an eligible maternal subset would need independent evidence.",
+    "crumbs": [
+      "Worked example: age, sex, and the healthy adult gut microbiome",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>4. Compare suitability</span>"
+    ]
+  },
+  {
+    "objectID": "04-compare-suitability.html#use-essential-requirements-then-explain-tradeoffs",
+    "href": "04-compare-suitability.html#use-essential-requirements-then-explain-tradeoffs",
+    "title": "4. Compare suitability",
+    "section": "",
+    "text": "Requirement\nPRJNA1114722\nPRJNA802976\nPRJNA322554\n\n\n\n\nAdult stool subset relevant to the brief\nInvestigate screened adults in supplementary metadata\nInfant antibiotic objective conflicts with adult brief\nMaternal and infant sampling require separation\n\n\nAge and sex available\nCheck the actual sample records\nDoes not remedy population mismatch\nNot established for an eligible adult subset in this review\n\n\nSource health definition\nDocumented screening process; preserve its limits\nNo healthy-adult claim supported by project description\nRelevant subset health evidence remains unresolved\n\n\nMetadata-to-microbiome linkage\nVerify exact IDs in feature table/archive\nTechnical availability does not establish adult eligibility\nRequires further work\n\n\nDecision\nUse the verified sample subset described in Step 5, with any stated route limitation\nExclude for this adult objective\nReview; do not silently include",
+    "crumbs": [
+      "Worked example: age, sex, and the healthy adult gut microbiome",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>4. Compare suitability</span>"
+    ]
+  },
+  {
+    "objectID": "04-compare-suitability.html#compare-practical-fit-only-after-eligibility",
+    "href": "04-compare-suitability.html#compare-practical-fit-only-after-eligibility",
+    "title": "4. Compare suitability",
+    "section": "Compare practical fit only after eligibility",
+    "text": "Compare practical fit only after eligibility\nFor candidates that meet the essentials, discuss useful age range, overlap by sex, available covariates, assay consistency, ease of sample mapping, access route, and effort needed. Explain why one candidate is the best fit for this particular learner task; do not claim it is the best dataset in all repositories.",
+    "crumbs": [
+      "Worked example: age, sex, and the healthy adult gut microbiome",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>4. Compare suitability</span>"
+    ]
+  },
+  {
+    "objectID": "04-compare-suitability.html#limit-the-conclusion-to-what-the-evidence-supports",
+    "href": "04-compare-suitability.html#limit-the-conclusion-to-what-the-evidence-supports",
+    "title": "4. Compare suitability",
+    "section": "Limit the conclusion to what the evidence supports",
+    "text": "Limit the conclusion to what the evidence supports\nAn observational cohort can support exploration of associations. It cannot by itself establish causal effects of age or sex. Population, geography, health screening, selection bias, and other covariates can limit transferability.",
+    "crumbs": [
+      "Worked example: age, sex, and the healthy adult gut microbiome",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>4. Compare suitability</span>"
+    ]
+  },
+  {
+    "objectID": "04-compare-suitability.html#ai-assistance",
+    "href": "04-compare-suitability.html#ai-assistance",
+    "title": "4. Compare suitability",
+    "section": "AI assistance",
+    "text": "AI assistance\n\nCompare these candidates against the supplied essential requirements. Use only the evidence table. Mark each requirement as supported, failed, or unresolved. Explain tradeoffs among eligible candidates without summing arbitrary scores, and identify the next evidence needed for unresolved candidates.\n\nHuman check: challenge any recommendation that overlooks an essential field, confuses sample and run counts, or treats absence of evidence as evidence of absence.\nOutput: a candidate comparison with reasons. Continue to Choose and verify.",
+    "crumbs": [
+      "Worked example: age, sex, and the healthy adult gut microbiome",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>4. Compare suitability</span>"
+    ]
+  },
+  {
+    "objectID": "05-choose-and-verify.html",
+    "href": "05-choose-and-verify.html",
+    "title": "5. Choose and verify",
+    "section": "",
+    "text": "State the decision precisely\nSelect the 280 adult sample records in Table S3 of Wu et al. (2024), PRJNA1114722, under the authors’ health-screening definition. Both a processed genus-table route and sample-to-run archive linkage have been checked.\nThe adult band totals independently reproduce the paper’s 82, 109, and 89. The sex-specific counts are computed from actual sample metadata rather than inferred from the full cohort’s sex totals.",
+    "crumbs": [
+      "Worked example: age, sex, and the healthy adult gut microbiome",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>5. Choose and verify</span>"
+    ]
+  },
+  {
+    "objectID": "05-choose-and-verify.html#state-the-decision-precisely",
+    "href": "05-choose-and-verify.html#state-the-decision-precisely",
+    "title": "5. Choose and verify",
+    "section": "",
+    "text": "Item\nVerified result\n\n\n\n\nRecruited sample records, S1\n1,018\n\n\nAuthors’ health-screened records, S2\n675\n\n\nComplete age/sex records, S3\n613\n\n\nS3 records with age ≥18\n280\n\n\nRecorded Female / Male among selected adults\n123 / 157\n\n\nSelected IDs matched to genus Table S9\n280\n\n\nSelected IDs matched to archive aliases/runs\n280",
+    "crumbs": [
+      "Worked example: age, sex, and the healthy adult gut microbiome",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>5. Choose and verify</span>"
+    ]
+  },
+  {
+    "objectID": "05-choose-and-verify.html#check-the-exact-membership",
+    "href": "05-choose-and-verify.html#check-the-exact-membership",
+    "title": "5. Choose and verify",
+    "section": "Check the exact membership",
+    "text": "Check the exact membership\nS3 is exactly the subset of S2 with nonmissing age and sex. The selected adults are then age ≥18. Shared ages and sex labels agree across S1, S2 and S3. Metadata sample IDs match both S9 IDs and ENA sample aliases exactly; no fuzzy matching, renaming, or order-based join is used.\nThe decision table covers every S1 record: 280 include, 676 exclude, and 62 review. The exclusions consist of 343 records outside the authors’ screened set and 333 screened complete-metadata records below age 18. The 62 screened records lacking age and/or sex remain review because adult eligibility cannot be established. The decision table applies these reasons in that declared order.\nThe archive contains 613 unique aliases/runs matching all S3 IDs. For the selected 280, preserve the original sample ID, BioSample accession, experiment accession, and run accession in the handoff. Do not treat the whole BioProject as the selected adult sample set.\nEligible adult metadata and mapping · All sample decisions · Selection summary",
+    "crumbs": [
+      "Worked example: age, sex, and the healthy adult gut microbiome",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>5. Choose and verify</span>"
+    ]
+  },
+  {
+    "objectID": "05-choose-and-verify.html#reproduce-the-extraction-and-figures",
+    "href": "05-choose-and-verify.html#reproduce-the-extraction-and-figures",
+    "title": "5. Choose and verify",
+    "section": "Reproduce the extraction and figures",
+    "text": "Reproduce the extraction and figures\nAfter following setup:\npython scripts/python/prepare_metadata.py\npython scripts/python/verify_metadata.py\nThe verifier does not import the preparation code. It reads the workbook using openpyxl and separately reproduces selected IDs, values, membership, archive mappings, feature linkage, all six age/sex cells, completeness, and source/output hashes.\nA PASS means those outputs agree with the supplied evidence. It does not independently confirm clinical status, representativeness, donor independence, or the validity of a future analysis.",
+    "crumbs": [
+      "Worked example: age, sex, and the healthy adult gut microbiome",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>5. Choose and verify</span>"
+    ]
+  },
+  {
+    "objectID": "05-choose-and-verify.html#independently-check-one-record",
+    "href": "05-choose-and-verify.html#independently-check-one-record",
+    "title": "5. Choose and verify",
+    "section": "Independently check one record",
+    "text": "Independently check one record\nChoose any row of eligible-adults.tsv. Find its exact sample ID in S3 and S9, confirm age and recorded sex, then locate its exact alias in the ENA run report. Check the BioSample and run accessions against the original archive. Record which row was checked and the date. Sample aliases, BioSample IDs and run accessions are distinct identifiers.",
+    "crumbs": [
+      "Worked example: age, sex, and the healthy adult gut microbiome",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>5. Choose and verify</span>"
+    ]
+  },
+  {
+    "objectID": "05-choose-and-verify.html#preserve-limits-before-handoff",
+    "href": "05-choose-and-verify.html#preserve-limits-before-handoff",
+    "title": "5. Choose and verify",
+    "section": "Preserve limits before handoff",
+    "text": "Preserve limits before handoff\nThe checked tables contain a unique sample ID but no separately verified participant identifier. The paper describes individuals; that description plus unique sample IDs is not an independent repeated-donor audit. Confirm the study’s observation unit before inferential analysis.\nThe available processed genus table supports a future compositional analysis route, with the original processing assumptions documented. Raw reads would need acquisition and QC, and microbial feature processing or statistical tests are outside this exercise.",
+    "crumbs": [
+      "Worked example: age, sex, and the healthy adult gut microbiome",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>5. Choose and verify</span>"
+    ]
+  },
+  {
+    "objectID": "05-choose-and-verify.html#ai-challenge-prompt",
+    "href": "05-choose-and-verify.html#ai-challenge-prompt",
+    "title": "5. Choose and verify",
+    "section": "AI challenge prompt",
+    "text": "AI challenge prompt\n\nChallenge this selection using the brief, candidate comparison, exact source metadata and coverage tables. Identify a claim that would exceed the evidence. Check whether the age/sex coverage supports the intended comparison and what donor, clinical or covariate checks remain. Do not replace a verified source fact with an unsupported assumption.\n\nOutput: a verified selection record and explicit limitations. Continue to Explain the choice.",
+    "crumbs": [
+      "Worked example: age, sex, and the healthy adult gut microbiome",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>5. Choose and verify</span>"
+    ]
+  },
+  {
+    "objectID": "06-explain-the-choice.html",
+    "href": "06-explain-the-choice.html",
+    "title": "6. Explain the choice",
+    "section": "",
+    "text": "Write a selection report a reader can check\nA good report connects the intended question to the chosen data, sample subset, evidence, and limits. Use the report template and compare it with the completed example.\nInclude:",
+    "crumbs": [
+      "Worked example: age, sex, and the healthy adult gut microbiome",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>6. Explain the choice</span>"
+    ]
+  },
+  {
+    "objectID": "06-explain-the-choice.html#write-a-selection-report-a-reader-can-check",
+    "href": "06-explain-the-choice.html#write-a-selection-report-a-reader-can-check",
+    "title": "6. Explain the choice",
+    "section": "",
+    "text": "The question and essential requirements, including the ≥18 adult rule.\nSearch sources, exact queries, dates, caps, and how inherited comparison candidates were introduced.\nCandidate decisions with original evidence and unresolved issues.\nThe selected study, exact metadata/sample identifiers, and supported access route.\nAge and sex coverage figures with denominators and source captions.\nIndependent verification results and source hashes.\nHealth-definition limits, population coverage, confounding, and sample-independence uncertainty.\nAI assistance and how its suggestions were checked.",
+    "crumbs": [
+      "Worked example: age, sex, and the healthy adult gut microbiome",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>6. Explain the choice</span>"
+    ]
+  },
+  {
+    "objectID": "06-explain-the-choice.html#suggested-explanation-pattern",
+    "href": "06-explain-the-choice.html#suggested-explanation-pattern",
+    "title": "6. Explain the choice",
+    "section": "Suggested explanation pattern",
+    "text": "Suggested explanation pattern\n\nWe selected this study and the documented adult subset because the source evidence supports the required stool context, health-screening definition, age and sex variables, and linkage to microbial measurements. Coverage plots show where age and sex comparisons may be sparse. Selection supports a proposed observational analysis; microbial differences have not been tested in this discovery exercise.\n\nReplace this generic wording with the actual verified counts, identifiers, route, and limitations from Step 5. Do not invent a successful raw-data handoff if only processed-feature linkage has been verified.",
+    "crumbs": [
+      "Worked example: age, sex, and the healthy adult gut microbiome",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>6. Explain the choice</span>"
+    ]
+  },
+  {
+    "objectID": "06-explain-the-choice.html#ai-report-review",
+    "href": "06-explain-the-choice.html#ai-report-review",
+    "title": "6. Explain the choice",
+    "section": "AI report review",
+    "text": "AI report review\n\nReview this draft against the supplied brief, comparison table, metadata summaries, source excerpts, selected IDs, and verification results. Separate observations from judgments. Flag unsupported claims about healthy status, representativeness, sex definitions, independence, or causality. Revise using supplied evidence only and retain unresolved limitations.\n\nRecord the tool/model and date when known, contribution, accepted suggestions, and human checks. State explicitly if no AI was used.",
+    "crumbs": [
+      "Worked example: age, sex, and the healthy adult gut microbiome",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>6. Explain the choice</span>"
+    ]
+  },
+  {
+    "objectID": "06-explain-the-choice.html#finish-discovery-before-moving-on",
+    "href": "06-explain-the-choice.html#finish-discovery-before-moving-on",
+    "title": "6. Explain the choice",
+    "section": "Finish discovery before moving on",
+    "text": "Finish discovery before moving on\nThe final package is a justified study/sample selection. Data downloads, file checksums, storage, and acquisition logs belong in Public Sequencing Data Acquisition. Biological quality control and age/sex association testing belong in the analysis stage.\nTo render a learner report, save it in reports/ and run:\nquarto render reports/my-selection-report.qmd --to html\nReports are ignored by Git. Apply the workflow to my study.",
+    "crumbs": [
+      "Worked example: age, sex, and the healthy adult gut microbiome",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>6. Explain the choice</span>"
+    ]
+  },
+  {
+    "objectID": "07-my-study.html",
+    "href": "07-my-study.html",
+    "title": "Apply the six steps to my study",
+    "section": "",
+    "text": "1. Describe the need\nCopy templates/dataset-brief.md. Specify the population, specimen, assay, outcome or comparison, observation unit, essential variables, and intended access route. Keep preferences separate from essentials.",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Apply the six steps to my study</span>"
+    ]
+  },
+  {
+    "objectID": "07-my-study.html#find-candidates",
+    "href": "07-my-study.html#find-candidates",
+    "title": "Apply the six steps to my study",
+    "section": "2. Find candidates",
+    "text": "2. Find candidates\nUse templates/search-log.tsv. Record repository and literature queries, timestamps, filters, result caps, source links, and raw evidence paths. Reconcile duplicate studies and overlapping cohorts. A limited search is valid when labeled as such.",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Apply the six steps to my study</span>"
+    ]
+  },
+  {
+    "objectID": "07-my-study.html#inspect-evidence",
+    "href": "07-my-study.html#inspect-evidence",
+    "title": "Apply the six steps to my study",
+    "section": "3. Inspect evidence",
+    "text": "3. Inspect evidence\nFollow source papers into supplementary metadata and archive records. Check values and identifiers rather than relying on titles. Save source versions and hashes. Document how clinical labels, sex categories, ages, and repeated samples were recorded.",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Apply the six steps to my study</span>"
+    ]
+  },
+  {
+    "objectID": "07-my-study.html#compare-suitability",
+    "href": "07-my-study.html#compare-suitability",
+    "title": "Apply the six steps to my study",
+    "section": "4. Compare suitability",
+    "text": "4. Compare suitability\nComplete templates/candidate-comparison.tsv. Mark essential requirements supported, failed, or unresolved. Among candidates that meet the essentials, explain tradeoffs in coverage, metadata, assay compatibility, and workload.",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Apply the six steps to my study</span>"
+    ]
+  },
+  {
+    "objectID": "07-my-study.html#choose-and-verify",
+    "href": "07-my-study.html#choose-and-verify",
+    "title": "Apply the six steps to my study",
+    "section": "5. Choose and verify",
+    "text": "5. Choose and verify\nCreate a sample eligibility table with a decision and reason for every row. Check duplicate identifiers, missing required variables, out-of-scope ages, and measurement linkage. Where relevant, inspect age by sex coverage and missingness before and after filtering. Never rename identifiers just to force a match.\nUse the worked-example code as a transparent example, not a universal validator: it is intentionally specific to the verified workbook schema. Adapting another dataset requires its own source dictionary and checks.",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Apply the six steps to my study</span>"
+    ]
+  },
+  {
+    "objectID": "07-my-study.html#explain-the-choice",
+    "href": "07-my-study.html#explain-the-choice",
+    "title": "Apply the six steps to my study",
+    "section": "6. Explain the choice",
+    "text": "6. Explain the choice\nWrite the report with the selected accession, exact sample subset, evidence, reasons for rejecting alternatives, uncertainties, and AI contribution. If no candidate meets the essentials, report no selection and identify the evidence or new search needed.\nKeep personal data in data/my-study/ and reports in reports/; both are ignored by Git. Public-data examples do not authorize sharing private participant information with an AI service.",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Apply the six steps to my study</span>"
+    ]
+  },
+  {
+    "objectID": "99-inputs-and-checks.html",
+    "href": "99-inputs-and-checks.html",
+    "title": "Appendix A — Inputs, source dictionary, and reproducibility checks",
+    "section": "",
+    "text": "Exact workbook layout\nThe original Table_1.XLSX is kept unchanged in data/source/.\nThe first metadata header cell in row 3 is empty because the sample label appears in the preceding grouped header. The script explicitly renames the first column sample_id; it does not shift columns or infer sample IDs from row numbers.\nNA/blank/unknown markers are missing. The loader disables pandas’ default NA inference so the valid string None is not silently erased. Clinical screening is taken from authors’ subset membership and methods, not reconstructed by assuming that any missing clinical answer means absence of disease.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Inputs, source dictionary, and reproducibility checks</span>"
+    ]
+  },
+  {
+    "objectID": "99-inputs-and-checks.html#exact-workbook-layout",
+    "href": "99-inputs-and-checks.html#exact-workbook-layout",
+    "title": "Appendix A — Inputs, source dictionary, and reproducibility checks",
+    "section": "",
+    "text": "Sheet\nHeader / data start\nRole\n\n\n\n\nTable S1\nField names row 3; data row 4\n1,018 recruited records\n\n\nTable S2\nField names row 3; data row 4\n675 source-defined health-screened records\n\n\nTable S3\nField names row 3; data row 4\n613 screened records with age and sex\n\n\nTable S9\nHeader row 2; data row 3\nProcessed genus-relative-abundance table with matching sample IDs\n\n\n\n\n\n\n\n\n\n\n\n\nSource field\nDerived field\nInterpretation\n\n\n\n\nFirst metadata column\nsample_id\nSource sample identifier; not an independently verified donor key\n\n\nAge\nage_years\nRecorded age in years; adult rule ≥18\n\n\nSex\nsex_recorded\nPreserve Female/Male as source labels; new labels trigger review\n\n\nBMI\nbmi\nSupplied covariate; completeness does not validate measurement\n\n\nProvince\nprovince\nGeographic metadata; 25 selected adults lack values\n\n\nSmoking\nsmoking\nRecorded category\n\n\nDrug\ndrug_recorded\nLiteral None retained as an answer",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Inputs, source dictionary, and reproducibility checks</span>"
+    ]
+  },
+  {
+    "objectID": "99-inputs-and-checks.html#evidence-provenance",
+    "href": "99-inputs-and-checks.html#evidence-provenance",
+    "title": "Appendix A — Inputs, source dictionary, and reproducibility checks",
+    "section": "Evidence provenance",
+    "text": "Evidence provenance\ndata/source/provenance.tsv records the exact source URL, UTC retrieval time, byte size, SHA-256 and role of every source file. The publisher supplementary index establishes the workbook download URL. The XML article provides methods and data availability. Archived contrast candidates retain their original earlier retrieval dates.\nThe workbook is credited to Wu et al. (2024), DOI 10.3389/fmicb.2024.1412991. Preserve their attribution and the source license when reusing it. The full workbook is bundled in the project ZIP; the HTML website publishes compact derived tables instead.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Inputs, source dictionary, and reproducibility checks</span>"
+    ]
+  },
+  {
+    "objectID": "99-inputs-and-checks.html#what-the-checks-reject",
+    "href": "99-inputs-and-checks.html#what-the-checks-reject",
+    "title": "Appendix A — Inputs, source dictionary, and reproducibility checks",
+    "section": "What the checks reject",
+    "text": "What the checks reject\nThe preparation script stops on changed source hashes, schema changes, duplicate/missing sample identifiers, implausible or unrecognized ages, unexpected sex labels, conflicting shared metadata, mismatched subset/feature IDs, and unexpected archive mappings. It does not coerce unknown labels into Female or Male.\nThe independent verifier uses openpyxl and standard Python counters rather than importing the preparation code. It also checks figure/output hashes; altering generated outputs without regenerating the record fails verification.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Inputs, source dictionary, and reproducibility checks</span>"
+    ]
+  },
+  {
+    "objectID": "99-inputs-and-checks.html#why-the-stages-differ",
+    "href": "99-inputs-and-checks.html#why-the-stages-differ",
+    "title": "Appendix A — Inputs, source dictionary, and reproducibility checks",
+    "section": "Why the stages differ",
+    "text": "Why the stages differ\nSelection uses S3 adults with defined metadata, not all archive records. Completeness is reported separately for S1, S2, and selected adults so filtering cannot conceal the original missingness. The six plotted age/sex cells total 280, while the all-S1 decision table totals 1,018.\nAge bands are [18,40), [40,60), and [60,100) for descriptive plotting. They do not prescribe the model for a future age/sex analysis or establish power for interactions.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Inputs, source dictionary, and reproducibility checks</span>"
+    ]
+  },
+  {
+    "objectID": "99-inputs-and-checks.html#reproduction-environment",
+    "href": "99-inputs-and-checks.html#reproduction-environment",
+    "title": "Appendix A — Inputs, source dictionary, and reproducibility checks",
+    "section": "Reproduction environment",
+    "text": "Reproduction environment\ndata/derived/environment.json records the Python, platform, pandas, numpy, matplotlib and openpyxl versions used. generated-checksums.tsv records exact output hashes. The logical tables and selection should reproduce under the declared requirements; PNG/SVG bytes can differ with graphics-library or font versions, so regeneration writes a new local hash record.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Inputs, source dictionary, and reproducibility checks</span>"
+    ]
+  },
+  {
+    "objectID": "99-inputs-and-checks.html#search-limitations",
+    "href": "99-inputs-and-checks.html#search-limitations",
+    "title": "Appendix A — Inputs, source dictionary, and reproducibility checks",
+    "section": "Search limitations",
+    "text": "Search limitations\nThe broad Europe PMC query is recorded with its first-page cap and total hits. The focused title query verifies the identified article. The example does not claim that every broad-query hit was screened or that the shortlist is exhaustive. The two infant-related contrasts are inherited examples, not new broad-query hits.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Inputs, source dictionary, and reproducibility checks</span>"
+    ]
+  },
+  {
+    "objectID": "99-inputs-and-checks.html#my-study",
+    "href": "99-inputs-and-checks.html#my-study",
+    "title": "Appendix A — Inputs, source dictionary, and reproducibility checks",
+    "section": "My study",
+    "text": "My study\nThe extraction code is specific to these verified source sheets. Another dataset needs its own source mapping and checks. The blank templates support other assays and repositories without forcing their identifiers through a sequence-archive-only scoring script.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Inputs, source dictionary, and reproducibility checks</span>"
+    ]
+  },
+  {
+    "objectID": "99-inputs-and-checks.html#using-ai-with-supporting-evidence",
+    "href": "99-inputs-and-checks.html#using-ai-with-supporting-evidence",
+    "title": "Appendix A — Inputs, source dictionary, and reproducibility checks",
+    "section": "Using AI with supporting evidence",
+    "text": "Using AI with supporting evidence\nEach prompt needs a clear task and relevant evidence. Attach the corresponding files or paste clearly labeled excerpts.\n\n\n\n\n\nflowchart TD\n    A[\"Define the question and task\"] --&gt; B[\"Attach relevant files or excerpts\"]\n    B --&gt; C[\"Ask AI to review the supplied evidence\"]\n    C --&gt; D[\"Check claims against original sources\"]\n    D --&gt; E{\"Is the evidence sufficient?\"}\n    E --&gt;|Yes| F[\"Record the decision and limitations\"]\n    E --&gt;|No| B\n\n\n\n\n\n\n\nWhat to provide\n\n\n\n\n\n\n\n\nDiscovery step\nSupporting material\nHuman check\n\n\n\n\nDescribe the need\nResearch question and dataset brief\nRequirements match the intended research\n\n\nFind candidates\nBrief, search terms, and search log\nStudies and source links exist\n\n\nInspect evidence\nStudy methods, metadata, and field definitions\nClaims match the original records\n\n\nCompare suitability\nBrief and candidate comparison table\nJudgments follow documented evidence\n\n\nChoose and verify\nSample decisions and verification output\nSelected samples meet the criteria\n\n\nExplain the choice\nDraft report and supporting tables\nConclusions reflect the evidence and limitations\n\n\n\n\n\nInstruction to include with each prompt\nUse the attached files and supplied excerpts as evidence. Identify the file, table, or field supporting each factual claim. Flag missing information rather than filling gaps with assumptions.\n\n\n\n\n\n\nProvide focused evidence\n\n\n\nAttach only the material needed for the task; the complete project ZIP is usually unnecessary. For tables, include column definitions and missing-value conventions. Metadata figures describe coverage and missingness; they do not establish microbiome associations.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Inputs, source dictionary, and reproducibility checks</span>"
+    ]
+  },
+  {
+    "objectID": "999-references.html",
+    "href": "999-references.html",
+    "title": "Appendix B — References and original evidence",
+    "section": "",
+    "text": "Main worked example\nWu J., Shen H., Lv Y., He J., Xie X., Xu Z., Yang P., Qian W., Bai T., and Hou X. (2024). Age over sex: evaluating gut microbiota differences in healthy Chinese populations. Frontiers in Microbiology 15:1412991. DOI: 10.3389/fmicb.2024.1412991. PMC full text.\nSources used directly: article methods and data availability; public supplementary Table_1.XLSX, sheets S1, S2, S3 and S9; publisher supplementary index. Credit for the original data belongs to the authors. The article states a CC BY license; preserve source attribution when reusing the supplementary material.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>B</span>  <span class='chapter-title'>References and original evidence</span>"
+    ]
+  },
+  {
+    "objectID": "999-references.html#main-worked-example",
+    "href": "999-references.html#main-worked-example",
+    "title": "Appendix B — References and original evidence",
+    "section": "",
+    "text": "PRJNA1114722, BioProject.\nPRJNA1114722, original ENA project XML.\nENA run report: exact request and source response in data/source/provenance.tsv and PRJNA1114722-runs.tsv.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>B</span>  <span class='chapter-title'>References and original evidence</span>"
+    ]
+  },
+  {
+    "objectID": "999-references.html#contrast-candidates",
+    "href": "999-references.html#contrast-candidates",
+    "title": "Appendix B — References and original evidence",
+    "section": "Contrast candidates",
+    "text": "Contrast candidates\n\nPRJNA802976, ENA project XML: infancy and systemic antibiotic treatment. Excluded for the adult objective.\nPRJNA322554, ENA project XML: early infant microbiome and maternal diet, with maternal and infant sampling described. Eligible maternal baseline status was not established in this review.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>B</span>  <span class='chapter-title'>References and original evidence</span>"
+    ]
+  },
+  {
+    "objectID": "999-references.html#primary-documentation",
+    "href": "999-references.html#primary-documentation",
+    "title": "Appendix B — References and original evidence",
+    "section": "Primary documentation",
+    "text": "Primary documentation\n\nEurope PMC REST services: literature queries and source retrieval.\nENA Portal API: archive metadata fields and queries.\nNCBI BioSample: biological source records.\nNCBI SRA documentation: study, experiment and run records.\nQuarto books: HTML book generation.\npandas read_excel: explicit header and missing-value handling.\n\nExact source bytes, hashes and retrieval dates are retained with the project. These references support discovery and metadata interpretation, not a claim that this exercise reproduced the paper’s biological results.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>B</span>  <span class='chapter-title'>References and original evidence</span>"
+    ]
+  }
+]
