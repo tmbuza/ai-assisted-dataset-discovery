@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "AI-Assisted Dataset Discovery",
     "section": "",
-    "text": "Find data that can answer the question\nA dataset is useful when its biological context, study design, assay, and metadata fit the intended research. This practical guide shows how to search for candidates, inspect the evidence, and explain a defensible selection.\nDescribe the need → Find candidates → Inspect evidence → Compare suitability → Choose and verify → Explain the choice",
+    "text": "Find data that can answer the question\nA dataset is useful when its biological context, study design, assay, and metadata fit the intended research. This practical guide shows how to search for candidates, inspect the evidence, and explain a defensible selection.\nDescribe the need → Find candidates → Inspect evidence → Compare suitability → Choose and verify → Explain the choice\nPreview the selection · Get started · Apply it to my study",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>AI-Assisted Dataset Discovery</span>"
     ]
@@ -14,7 +14,7 @@
     "href": "index.html#find-data-that-can-answer-the-question",
     "title": "AI-Assisted Dataset Discovery",
     "section": "",
-    "text": "One question throughout\n\nAmong adults described as healthy in the source study, how does stool microbiome composition vary with age and sex?\n\nThe worked example investigates a public study without assuming that its title establishes eligibility. It follows the evidence into supplementary metadata and sample identifiers, checks which adults are usable, and uses figures to reveal coverage and missing information.\nPreview the selection · Get started · Apply it to my study",
+    "text": "One question throughout\n\n\n\nAmong adults described as healthy in the source study, how does stool microbiome composition vary with age and sex?\nThis question guides every dataset selection decision. The worked example shows how to find candidate studies, check their health definitions and sample metadata, and select a dataset with usable age, sex, and microbiome information.\nFigures reveal age and sex coverage, group imbalances, and missing metadata. The final selection explains why the dataset fits the question, which samples are eligible, and what limitations remain.",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>AI-Assisted Dataset Discovery</span>"
     ]
@@ -74,7 +74,7 @@
     "href": "00-get-started.html#reproduce-the-tables-and-figures",
     "title": "Get started",
     "section": "Reproduce the tables and figures",
-    "text": "Reproduce the tables and figures\nPython 3.10 or later is required for the optional reproduction path. macOS/Linux:\npython3 -m venv .venv\nsource .venv/bin/activate\npython -m pip install -r requirements.txt\npython scripts/python/prepare_metadata.py\npython scripts/python/verify_metadata.py\nWindows PowerShell:\npy -3 -m venv .venv\n.venv\\Scripts\\Activate.ps1\npython -m pip install -r requirements.txt\npython scripts/python/prepare_metadata.py\npython scripts/python/verify_metadata.py\nIf PowerShell activation is restricted, use .venv\\Scripts\\python.exe in place of python; changing execution policy is unnecessary.\nThe preparation script reads the bundled public supplementary workbook and ENA metadata. It never downloads sequencing reads. It writes derived tables in data/derived/ and figures in assets/figures/. Re-running replaces generated files, so preserve manual notes in a separate report.",
+    "text": "Reproduce the tables and figures\nPython 3.10 or later is required for the optional reproduction path. macOS/Linux:\npython3 -m venv .venv\nsource .venv/bin/activate\npython -m pip install --upgrade pip\npython -m pip install -r requirements.txt\npython scripts/python/prepare_metadata.py\npython scripts/python/verify_metadata.py\nWindows PowerShell:\npy -3 -m venv .venv\n.venv\\Scripts\\Activate.ps1\npython -m pip install -r requirements.txt\npython scripts/python/prepare_metadata.py\npython scripts/python/verify_metadata.py\nIf PowerShell activation is restricted, use .venv\\Scripts\\python.exe in place of python; changing execution policy is unnecessary.\nThe preparation script reads the bundled public supplementary workbook and ENA metadata. It never downloads sequencing reads. It writes derived tables in data/derived/ and figures in assets/figures/. Re-running replaces generated files, so preserve manual notes in a separate report.",
     "crumbs": [
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>Get started</span>"
     ]
